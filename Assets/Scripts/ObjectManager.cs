@@ -5,11 +5,6 @@ using UnityEngine;
 public class ObjectManager : MonoBehaviour {
 
     public GameObject currentObject;
-
-	// Use this for initialization
-	void Start () {
-		
-	}
 	
 	// Update is called once per frame
 	void Update () {

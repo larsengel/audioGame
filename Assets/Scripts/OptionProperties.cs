@@ -12,13 +12,6 @@ public class OptionProperties : MonoBehaviour {
     public bool keepParentMusic;
     public bool keepParentAmbience;
 
-	// Use this for initialization
-	void Start () {
-		
-	}
-	
-	// Update is called once per frame
-	void Update () {
-		
-	}
+    public GameObject parent;
+    public GameObject[] children;
 }

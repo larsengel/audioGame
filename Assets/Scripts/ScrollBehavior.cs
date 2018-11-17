@@ -3,17 +3,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using System;
 
-public class ScrollBehavior : MonoBehaviour {
+public class ScrollBehavior : BaseSwipeBehavior {
 
-    public GameObject parent;
-    public GameObject[] elements;
     public bool isActive = false;
-
-    public Vector2 fingerDownPosition;
-    public Vector2 fingerUpPosition;
     public int itemNumber = 0;
 
-    private float minDistanceForScroll = 300f;
     public bool holding = false; // to check if touch movement was started in this object or maybe in the previous one
 
     // Update is called once per frame
@@ -54,50 +48,35 @@ public class ScrollBehavior : MonoBehaviour {
     }
 
     void SendScroll(SwipeDirection direction) {
-        if (elements.Length > 0) {
+        OptionProperties optionProperties = GetComponent<OptionProperties>();
+        if (optionProperties.children.Length > 0) {
             if (direction == SwipeDirection.Up && itemNumber >= 0) {
                 itemNumber--;
                 if (itemNumber < 0) {
-                    itemNumber = elements.Length - 1;
+                    itemNumber = optionProperties.children.Length - 1;
                 }
                 //Handheld.Vibrate();
-                AudioClip sound = elements[itemNumber].GetComponent<OptionProperties>().readOption;
+                AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
-            } else if (direction == SwipeDirection.Down && itemNumber < elements.Length) {
+            } else if (direction == SwipeDirection.Down && itemNumber < optionProperties.children.Length) {
                 itemNumber++;
-                if (itemNumber == elements.Length) {
+                if (itemNumber == optionProperties.children.Length) {
                     itemNumber = 0;
                 }
                 //Handheld.Vibrate();
-                AudioClip sound = elements[itemNumber].GetComponent<OptionProperties>().readOption;
+                AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
             }
 
-            GetComponent<TextMesh>().text = "Scroll item: " + elements[itemNumber].GetComponent<OptionProperties>().objectName;
+            GetComponent<TextMesh>().text = "Scroll item: " + optionProperties.children[itemNumber].GetComponent<OptionProperties>().objectName;
         }
 
 
-        if (direction == SwipeDirection.Left && parent) {
+        if (direction == SwipeDirection.Left && optionProperties.parent) {
             GetComponent<TextMesh>().text = "";
-            GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(parent, true);
+            GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(optionProperties.parent, true);
            
             //Handheld.Vibrate();
         }
-    }
-
-    bool IsVerticalSwipe() {
-        return VerticalMoveDistance() > HorizontalMoveDistance();
-    }
-
-    bool ScrollDistanceCheckMet() {
-        return VerticalMoveDistance() > minDistanceForScroll || HorizontalMoveDistance() > minDistanceForScroll;
-    }
-
-    float VerticalMoveDistance() {
-        return Mathf.Abs(fingerDownPosition.y - fingerUpPosition.y);
-    }
-
-    float HorizontalMoveDistance() {
-        return Mathf.Abs(fingerDownPosition.x - fingerUpPosition.x);
     }
 }
