@@ -12,6 +12,8 @@ public class OptionProperties : MonoBehaviour {
     public bool keepParentMusic;
     public bool keepParentAmbience;
 
+    public bool interaction;
+
     public GameObject parent;
     public GameObject[] children;
 }

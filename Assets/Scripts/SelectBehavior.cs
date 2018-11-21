@@ -6,7 +6,8 @@ public class SelectBehavior : BaseSwipeBehavior {
 
     float timer;
     bool holding = false;
-    float holdDur = 1f;
+    float holdDurMin = 1f;
+    float holdDurMax = 1.5f;
 
     private float minDistanceForScroll = 5f;
 
@@ -29,12 +30,20 @@ public class SelectBehavior : BaseSwipeBehavior {
             fingerDownPosition = Input.mousePosition;
         }
 
-        if (holding && Time.time - timer > holdDur && !ScrollDistanceCheckMet()) {
+        if (
+            holding && 
+            Time.time - timer > holdDurMin &&
+            Time.time - timer < holdDurMax &&
+            !ScrollDistanceCheckMet()) {
             GameObject oldObject = GetComponent<ObjectManager>().currentObject;
             GameObject[] children = oldObject.GetComponent<OptionProperties>().children;
-            ScrollBehavior scrollBehavior = oldObject.GetComponent<ScrollBehavior>();
+            ScrollBehavior scrollBehavior = GetComponent<ScrollBehavior>();
             GameObject selectedObject = children[scrollBehavior.itemNumber];
-            GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(selectedObject, false);
+            if (!selectedObject.GetComponent<OptionProperties>().interaction) {
+                GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(selectedObject, false);
+            } else {
+                // TODO implement interaction handling
+            }
             timer = float.PositiveInfinity;
             holding = false;
         }

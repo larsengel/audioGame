@@ -4,16 +4,20 @@ using UnityEngine;
 using System;
 
 public class ScrollBehavior : BaseSwipeBehavior {
-
-    public bool isActive = false;
+    
     public int itemNumber = 0;
 
     public bool holding = false; // to check if touch movement was started in this object or maybe in the previous one
 
+    private ObjectManager objectManager;
+
+    private void Awake() {
+        objectManager = GameObject.Find("__Main").GetComponent<ObjectManager>();
+    }
+
     // Update is called once per frame
     void Update() {
-        if (isActive) {
-            GameObject.Find("__Debug").GetComponent<TextMesh>().text = 
+            GameObject.Find("__Debug_Coordinates").GetComponent<TextMesh>().text = 
                 "Up: " + fingerUpPosition.x + ", " + fingerUpPosition.y + ", Down: " + fingerDownPosition.x + ", " + fingerDownPosition.y;
 
             if (Input.GetMouseButtonDown(0)) {
@@ -31,7 +35,6 @@ public class ScrollBehavior : BaseSwipeBehavior {
             }
 
             DetectScroll();
-        }
     }
 
     void DetectScroll() {
@@ -48,7 +51,7 @@ public class ScrollBehavior : BaseSwipeBehavior {
     }
 
     void SendScroll(SwipeDirection direction) {
-        OptionProperties optionProperties = GetComponent<OptionProperties>();
+        OptionProperties optionProperties = objectManager.currentObject.GetComponent<OptionProperties>();
         if (optionProperties.children.Length > 0) {
             if (direction == SwipeDirection.Up && itemNumber >= 0) {
                 itemNumber--;
@@ -68,13 +71,13 @@ public class ScrollBehavior : BaseSwipeBehavior {
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
             }
 
-            GetComponent<TextMesh>().text = "Scroll item: " + optionProperties.children[itemNumber].GetComponent<OptionProperties>().objectName;
+            GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = optionProperties.children[itemNumber].GetComponent<OptionProperties>().objectName;
         }
 
 
         if (direction == SwipeDirection.Left && optionProperties.parent) {
-            GetComponent<TextMesh>().text = "";
-            GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(optionProperties.parent, true);
+            GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
+            objectManager.switchObject(optionProperties.parent, true);
            
             //Handheld.Vibrate();
         }

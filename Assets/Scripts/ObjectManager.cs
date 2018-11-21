@@ -13,12 +13,9 @@ public class ObjectManager : MonoBehaviour {
 
     public void switchObject(GameObject newObject, bool goingBack) {
         GameObject oldObject = GetComponent<ObjectManager>().currentObject;
-        oldObject.GetComponent<TextMesh>().text = "";
-        ScrollBehavior scrollBehavior = oldObject.GetComponent<ScrollBehavior>();
-        scrollBehavior.isActive = false;
+        ScrollBehavior scrollBehavior = GetComponent<ScrollBehavior>();
         scrollBehavior.holding = false;
-        
-        newObject.GetComponent<ScrollBehavior>().isActive = true;
+        scrollBehavior.itemNumber = 0;
 
         OptionProperties optionProperties = newObject.GetComponent<OptionProperties>();
 
@@ -33,7 +30,8 @@ public class ObjectManager : MonoBehaviour {
         if (!keepPreviousMusic) {
             AudioClip sound = newObject.GetComponent<OptionProperties>().music;
             GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>().PlaySound(sound);
-        }    
+        }
+        GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = optionProperties.children[0].GetComponent<OptionProperties>().objectName;
 
         GetComponent<ObjectManager>().currentObject = newObject;
     }
