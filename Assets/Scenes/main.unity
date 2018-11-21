@@ -264,7 +264,7 @@ Prefab:
         type: 2}
       propertyPath: parent
       value: 
-      objectReference: {fileID: 460770991}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: children.Array.data[0]
@@ -323,7 +323,7 @@ Prefab:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: children.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
       propertyPath: m_LocalPosition.x
@@ -384,6 +384,21 @@ Prefab:
         type: 2}
       propertyPath: objectName
       value: Own Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: children.Array.data[2]
+      value: 
+      objectReference: {fileID: 1652751315}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: canLeaveRoom
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
@@ -651,6 +666,11 @@ Prefab:
       propertyPath: objectName
       value: Table with bread
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -794,75 +814,14 @@ Prefab:
       propertyPath: objectName
       value: Table
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-  m_IsPrefabAsset: 0
---- !u!1001 &764418493
-Prefab:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 1729254512}
-    m_Modifications:
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalPosition.y
-      value: -2.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_RootOrder
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
-      propertyPath: m_Name
-      value: 02_Take
-      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
-      propertyPath: parent
-      value: 
-      objectReference: {fileID: 1729254506}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 2}
-      propertyPath: objectName
-      value: Take Letter
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 2}
-      propertyPath: interaction
-      value: 1
+      propertyPath: type
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
---- !u!1 &764418494 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-    type: 2}
-  m_PrefabInternal: {fileID: 764418493}
 --- !u!1001 &772210812
 Prefab:
   m_ObjectHideFlags: 0
@@ -915,6 +874,16 @@ Prefab:
         type: 2}
       propertyPath: objectName
       value: Rosenheim
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: isActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
@@ -1118,6 +1087,11 @@ Prefab:
       propertyPath: objectName
       value: Glass Cabinett
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1320,6 +1294,16 @@ Prefab:
       propertyPath: objectName
       value: Blue Shirt
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: activatesOption
+      value: 
+      objectReference: {fileID: 1652751315}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1386,6 +1370,16 @@ Prefab:
       propertyPath: objectName
       value: White Shirt
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: activatesOption
+      value: 
+      objectReference: {fileID: 1652751315}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1451,6 +1445,11 @@ Prefab:
         type: 2}
       propertyPath: objectName
       value: Look through window
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
@@ -1654,9 +1653,19 @@ Prefab:
       propertyPath: parent
       value: 
       objectReference: {fileID: 2003817319}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
+--- !u!1 &1652751315 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+    type: 2}
+  m_PrefabInternal: {fileID: 1793808688}
 --- !u!1001 &1729254505
 Prefab:
   m_ObjectHideFlags: 0
@@ -1667,7 +1676,7 @@ Prefab:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: children.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
       propertyPath: m_LocalPosition.x
@@ -1724,7 +1733,7 @@ Prefab:
         type: 2}
       propertyPath: children.Array.data[1]
       value: 
-      objectReference: {fileID: 764418494}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: objectName
@@ -1801,6 +1810,16 @@ Prefab:
       propertyPath: objectName
       value: Read Letter
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: activatesOption
+      value: 
+      objectReference: {fileID: 772210813}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1809,6 +1828,92 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
     type: 2}
   m_PrefabInternal: {fileID: 1772660513}
+--- !u!1001 &1793808688
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 460770992}
+    m_Modifications:
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: children.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_Name
+      value: 03_Leave_Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: parent
+      value: 
+      objectReference: {fileID: 460770991}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: interaction
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: objectName
+      value: Leave Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: children.Array.data[0]
+      value: 
+      objectReference: {fileID: 497349081}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: newRoom
+      value: 
+      objectReference: {fileID: 497349081}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: isActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+  m_IsPrefabAsset: 0
 --- !u!1 &1965590569
 GameObject:
   m_ObjectHideFlags: 0

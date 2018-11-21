@@ -51,12 +51,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bde0b649b5bd8e14b9d559ef82d167fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 1
+  canLeaveRoom: 1
+  type: 0
   readOption: {fileID: 0}
   ambienceSound: {fileID: 0}
   music: {fileID: 0}
   objectName: 
   keepParentMusic: 0
   keepParentAmbience: 0
-  interaction: 0
   parent: {fileID: 0}
   children: []
+  newRoom: {fileID: 0}

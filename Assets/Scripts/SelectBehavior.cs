@@ -39,11 +39,14 @@ public class SelectBehavior : BaseSwipeBehavior {
             GameObject[] children = oldObject.GetComponent<OptionProperties>().children;
             ScrollBehavior scrollBehavior = GetComponent<ScrollBehavior>();
             GameObject selectedObject = children[scrollBehavior.itemNumber];
-            if (!selectedObject.GetComponent<OptionProperties>().interaction) {
+            OptionProperties optionProterties = selectedObject.GetComponent<OptionProperties>();
+            if (optionProterties.type == OptionTypesEnum.Room) {
                 GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(selectedObject, false);
-            } else {
-                // TODO implement interaction handling
-            }
+            } else if (optionProterties.type == OptionTypesEnum.SwitchRoom) {
+                GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(optionProterties.newRoom, false);
+            } else if (optionProterties.type == OptionTypesEnum.OptionActivator) {
+                optionProterties.activatesOption.GetComponent<OptionProperties>().isActive = true;
+            } 
             timer = float.PositiveInfinity;
             holding = false;
         }
