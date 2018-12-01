@@ -5,6 +5,7 @@ using UnityEngine;
 public class ObjectManager : MonoBehaviour {
 
     public GameObject currentObject;
+    public List<Variables> variables;
 	
 	// Update is called once per frame
 	void Update () {
@@ -32,6 +33,26 @@ public class ObjectManager : MonoBehaviour {
             GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>().PlaySound(sound);
         }
         GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = optionProperties.children[0].GetComponent<OptionProperties>().objectName;
+
+        for (int i = 0; i < optionProperties.children.Length; i++) {
+            OptionProperties childOptionProperties = optionProperties.children[i].GetComponent<OptionProperties>();
+            if (childOptionProperties.isConditional) {
+                optionProperties.children[i] = childOptionProperties.parent;
+            }
+            if (optionProperties.children[i].GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional) {
+                foreach (var conditionalChild in optionProperties.children[i].GetComponent<OptionProperties>().conditionalChilds) {
+                    bool valid = true;
+                    foreach (var necessaryVariable in conditionalChild.necessaryVariables) {
+                        if (!variables.Contains(necessaryVariable)) {
+                            valid = false;
+                        }
+                    }
+                    if (valid) {
+                        optionProperties.children[i] = conditionalChild.child;
+                    }
+                }
+            }
+        }
 
         GetComponent<ObjectManager>().currentObject = newObject;
     }

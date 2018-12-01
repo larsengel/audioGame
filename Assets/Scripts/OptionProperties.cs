@@ -13,6 +13,8 @@ public class OptionProperties : MonoBehaviour {
     public bool isActive;
     // Wether the player can leave a room with swiping left or not
     public bool canLeaveRoom;
+    // Set this to true if this object is a conditional child
+    public bool isConditional;
 
 
     [Header("Audio Settings")]
@@ -30,5 +32,13 @@ public class OptionProperties : MonoBehaviour {
     public GameObject newRoom;
     public GameObject[] optionsToActivate;
     public GameObject[] optionsToDeactivate;
+    public List<Variables> variablesToSet;
 
+    public Conditionals[] conditionalChilds;
+}
+
+[System.Serializable]
+public struct Conditionals {
+    public GameObject child;
+    public List<Variables> necessaryVariables;
 }

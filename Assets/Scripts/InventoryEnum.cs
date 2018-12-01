@@ -1,0 +1,7 @@
+﻿public enum Variables
+{
+    hasShirt,
+    isClean,
+    hasBread,
+    hasLetter
+};

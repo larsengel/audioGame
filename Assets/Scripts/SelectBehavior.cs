@@ -59,6 +59,19 @@ public class SelectBehavior : BaseSwipeBehavior {
                 foreach (var option in optionProterties.optionsToDeactivate) {
                     option.GetComponent<OptionProperties>().isActive = false;
                 }
+                foreach(var item in optionProterties.variablesToSet) {
+                    objectManager.variables.Add(item);
+                }
+
+                int activeChilds = 0;
+                foreach(var child in objectManager.currentObject.GetComponent<OptionProperties>().children) {
+                    activeChilds += child.GetComponent<OptionProperties>().isActive ? 1 : 0;
+                }
+
+                if (activeChilds == 0) {
+                    GameObject parent = objectManager.currentObject.GetComponent<OptionProperties>().parent;
+                    objectManager.switchObject(parent, false);
+                }
 
             });
             // 3. Reset variables for checking of hold

@@ -2,5 +2,6 @@
 {
     Room,
     Object,
-    SwitchRoom
+    SwitchRoom,
+    Conditional
 };
