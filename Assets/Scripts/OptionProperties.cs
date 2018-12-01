@@ -26,7 +26,8 @@ public class OptionProperties : MonoBehaviour {
 
     // Set this for OptionTypesEnum.SwitchRoom to directly switch a room
     public GameObject newRoom;
+    
+    public GameObject[] optionsToActivate;
+    public GameObject[] optionsToDeactivate;
 
-    // Set this for OptionTypesEnum.OptionActivator to activate an option
-    public GameObject activatesOption;
 }

@@ -44,9 +44,14 @@ public class SelectBehavior : BaseSwipeBehavior {
                 GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(selectedObject, false);
             } else if (optionProterties.type == OptionTypesEnum.SwitchRoom) {
                 GameObject.Find("__Main").GetComponent<ObjectManager>().switchObject(optionProterties.newRoom, false);
-            } else if (optionProterties.type == OptionTypesEnum.OptionActivator) {
-                optionProterties.activatesOption.GetComponent<OptionProperties>().isActive = true;
-            } 
+            }
+
+            foreach (var option in optionProterties.optionsToActivate) {
+                option.GetComponent<OptionProperties>().isActive = true;
+            }
+            foreach (var option in optionProterties.optionsToDeactivate) {
+                option.GetComponent<OptionProperties>().isActive = false;
+            }
             timer = float.PositiveInfinity;
             holding = false;
         }
