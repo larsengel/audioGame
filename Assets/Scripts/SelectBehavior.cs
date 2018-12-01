@@ -55,9 +55,20 @@ public class SelectBehavior : BaseSwipeBehavior {
 
                 foreach (var option in optionProterties.optionsToActivate) {
                     option.GetComponent<OptionProperties>().isActive = true;
+                    if (option.GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional) {
+                        foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds) {
+                            conditionalChild.child.GetComponent<OptionProperties>().isActive = true;
+                        }
+                    }
                 }
+
                 foreach (var option in optionProterties.optionsToDeactivate) {
                     option.GetComponent<OptionProperties>().isActive = false;
+                    if (option.GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional) {
+                        foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds) {
+                            conditionalChild.child.GetComponent<OptionProperties>().isActive = false;
+                        }
+                    }
                 }
                 foreach(var item in optionProterties.variablesToSet) {
                     objectManager.variables.Add(item);
