@@ -9,28 +9,22 @@ public class ScrollBehavior : BaseSwipeBehavior {
 
     public bool holding = false; // to check if touch movement was started in this object or maybe in the previous one
 
-    private ObjectManager objectManager;
-
-    private void Awake() {
-        objectManager = GameObject.Find("__Main").GetComponent<ObjectManager>();
-    }
-
     // Update is called once per frame
     void Update() {
             GameObject.Find("__Debug_Coordinates").GetComponent<TextMesh>().text = 
                 "Up: " + fingerUpPosition.x + ", " + fingerUpPosition.y + ", Down: " + fingerDownPosition.x + ", " + fingerDownPosition.y;
 
-            if (Input.GetMouseButtonDown(0)) {
+            if (Input.GetMouseButtonDown(0) && !conversationManager.isInConversation) {
                 fingerUpPosition = Input.mousePosition;
                 fingerDownPosition = Input.mousePosition;
                 holding = true;
             }
 
-            if (Input.GetMouseButton(0) && holding) {
+            if (Input.GetMouseButton(0) && holding && !conversationManager.isInConversation) {
                 fingerDownPosition = Input.mousePosition;
             }
 
-            if (Input.GetMouseButtonUp(0)) {
+            if (Input.GetMouseButtonUp(0) && !conversationManager.isInConversation) {
                 holding = false;
             }
 
@@ -39,7 +33,7 @@ public class ScrollBehavior : BaseSwipeBehavior {
 
     void DetectScroll() {
         SwipeDirection direction;
-        if (ScrollDistanceCheckMet()) {
+        if (ScrollDistanceCheckMet() && !conversationManager.isInConversation) {
             if (IsVerticalSwipe()) {
                 direction = fingerDownPosition.y - fingerUpPosition.y > 0 ? SwipeDirection.Up : SwipeDirection.Down;
             } else {
