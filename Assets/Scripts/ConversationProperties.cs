@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class ConversationProperties : MonoBehaviour {
 
-    public AudioClip[] audioClips;
+    public AudioClips[] audioClips;
 
 	// Use this for initialization
 	void Start () {
@@ -15,4 +15,12 @@ public class ConversationProperties : MonoBehaviour {
 	void Update () {
 		
 	}
+
+}
+
+[System.Serializable]
+public class AudioClips {
+    public AudioClip clip;
+    [Range(0.1f, 1f)]
+    public float volume = 1f;
 }

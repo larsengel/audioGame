@@ -97,11 +97,11 @@ public class SelectBehavior : BaseSwipeBehavior {
     }
 
     void playConversation(GameObject selectedObject, System.Action<int> callBack) {
-        AudioClip[] audioClips;
+        AudioClips[] audioClips;
         if (selectedObject.GetComponent<OptionProperties>().conversation) {
             audioClips = selectedObject.GetComponent<OptionProperties>().conversation.GetComponent<ConversationProperties>().audioClips;
         } else {
-            audioClips = new AudioClip[0];
+            audioClips = new AudioClips[0];
         }
         conversationManager.isInConversation = true;
         StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, callBack));

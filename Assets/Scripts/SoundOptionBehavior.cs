@@ -27,13 +27,14 @@ public class SoundOptionBehavior : MonoBehaviour {
     }
 
 
-    public IEnumerator PlayAudioSequentially(AudioClip[] clips, System.Action<int> callBack) {
+    public IEnumerator PlayAudioSequentially(AudioClips[] clips, System.Action<int> callBack) {
         yield return null;
 
         //1.Loop through each AudioClip
         for (int i = 0; i < clips.Length; i++) {
             //2.Assign current AudioClip to audiosource
-            source.clip = clips[i];
+            source.clip = clips[i].clip;
+            source.volume = clips[i].volume;
 
             //3.Play Audio
             source.Play();
