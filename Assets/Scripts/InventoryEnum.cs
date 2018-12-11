@@ -3,5 +3,7 @@
     hasShirt,
     isClean,
     hasBread,
-    hasLetter
+    hasLetter,
+    questStarted,
+    hasSword
 };
