@@ -19,8 +19,8 @@ public class OptionProperties : MonoBehaviour {
 
     [Header("Audio Settings")]
     public AudioClip readOption;
-    public AudioClip ambienceSound;
     public AudioClip music;
+    public GameObject ambienceSound;
     public GameObject conversation;
     public bool keepParentMusic;
     public bool keepParentAmbience;

@@ -24,8 +24,10 @@ public class ObjectManager : MonoBehaviour {
         bool keepPreviousMusic = goingBack ? oldObject.GetComponent<OptionProperties>().keepParentMusic : optionProperties.keepParentMusic;
 
         if (!keepPreviousAmbience) {
-            AudioClip sound = optionProperties.ambienceSound;
-            GameObject.Find("SoundAmbient").GetComponent<SoundOptionBehavior>().PlaySound(sound);
+            if (optionProperties.ambienceSound != null)
+                optionProperties.ambienceSound.GetComponent<AmbienceSoundBehavior>().StartAmbience();
+            if (oldObject.GetComponent<OptionProperties>().ambienceSound != null)
+                oldObject.GetComponent<OptionProperties>().ambienceSound.GetComponent<AmbienceSoundBehavior>().StopAmbience();
         }
 
         if (!keepPreviousMusic) {
