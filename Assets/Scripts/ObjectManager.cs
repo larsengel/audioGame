@@ -57,11 +57,6 @@ public class ObjectManager : MonoBehaviour {
             }
         }
 
-        if (!roomsVisited.Contains(newObject.name))
-        {
-            roomsVisited.Add(newObject.name);
-        }
-
         GetComponent<ObjectManager>().currentObject = newObject;
     }
 }

@@ -127,5 +127,9 @@ public class SelectBehavior : BaseSwipeBehavior {
         }
         conversationManager.isInConversation = true;
         StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, callBack));
+        if (!objectManager.roomsVisited.Contains(selectedObject.name))
+        {
+            objectManager.roomsVisited.Add(selectedObject.name);
+        }
     }
 }
