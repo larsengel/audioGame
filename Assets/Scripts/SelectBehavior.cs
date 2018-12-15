@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using Unity.Collections;
 using UnityEngine;
 
@@ -44,16 +45,17 @@ public class SelectBehavior : BaseSwipeBehavior {
             GameObject selectedObject = children[scrollBehavior.itemNumber];
             OptionProperties optionProterties = selectedObject.GetComponent<OptionProperties>();
 
-            // 1. Play Conversation and wait for it to finish (do rest in callback)
+            // 1. Switch room
+            if (optionProterties.type == OptionTypesEnum.Room) {
+                objectManager.switchObject(selectedObject, false);
+            } else if (optionProterties.type == OptionTypesEnum.SwitchRoom) {
+                objectManager.switchObject(optionProterties.newRoom, false);
+            }
+            
+            // 2. Play Conversation and wait for it to finish (do rest in callback)
             playConversation(selectedObject, (int i) => {
                 conversationManager.isInConversation = false;
-                // 2. Do action or switch room
-                if (optionProterties.type == OptionTypesEnum.Room) {
-                    objectManager.switchObject(selectedObject, false);
-                } else if (optionProterties.type == OptionTypesEnum.SwitchRoom) {
-                    objectManager.switchObject(optionProterties.newRoom, false);
-                }
-
+                // 3. Do action or switch room
                 foreach (var option in optionProterties.optionsToActivate) {
                     option.GetComponent<OptionProperties>().isActive = true;
                     if (option.GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional) {
@@ -99,8 +101,18 @@ public class SelectBehavior : BaseSwipeBehavior {
 
     void playConversation(GameObject selectedObject, System.Action<int> callBack) {
         AudioClips[] audioClips;
-        if (selectedObject.GetComponent<OptionProperties>().conversationObject) {
-            audioClips = selectedObject.GetComponent<OptionProperties>().conversationObject.GetComponent<ConversationProperties>().audioClips;
+        if (selectedObject.GetComponent<OptionProperties>().conversationObject)
+        {
+            ConversationProperties properties = selectedObject.GetComponent<OptionProperties>().conversationObject
+                .GetComponent<ConversationProperties>();
+            if (objectManager.roomsVisited.Contains(selectedObject.name) && properties.clipsSecondVisit != null)
+            {
+                audioClips = properties.clipsSecondVisit;
+            }
+            else
+            {
+                audioClips = properties.audioClips;
+            }
         } else if (selectedObject.GetComponent<OptionProperties>().singleConversation)
         {
             AudioClips clip = new AudioClips();
@@ -115,5 +127,9 @@ public class SelectBehavior : BaseSwipeBehavior {
         }
         conversationManager.isInConversation = true;
         StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, callBack));
+        if (!objectManager.roomsVisited.Contains(selectedObject.name))
+        {
+            objectManager.roomsVisited.Add(selectedObject.name);
+        }
     }
 }

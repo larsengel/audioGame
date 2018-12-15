@@ -6,6 +6,8 @@ public class ConversationProperties : MonoBehaviour {
 
     public AudioClips[] audioClips;
 
+	public AudioClips[] clipsSecondVisit;
+
 	// Use this for initialization
 	void Start () {
 		

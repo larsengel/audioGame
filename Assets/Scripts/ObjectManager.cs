@@ -6,6 +6,7 @@ public class ObjectManager : MonoBehaviour {
 
     public GameObject currentObject;
     public List<Variables> variables;
+    public List<string> roomsVisited;
 	
 	// Update is called once per frame
 	void Update () {
