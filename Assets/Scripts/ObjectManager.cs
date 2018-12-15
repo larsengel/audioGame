@@ -40,7 +40,7 @@ public class ObjectManager : MonoBehaviour {
         for (int i = 0; i < optionProperties.children.Length; i++) {
             OptionProperties childOptionProperties = optionProperties.children[i].GetComponent<OptionProperties>();
             if (childOptionProperties.isConditional) {
-                optionProperties.children[i] = childOptionProperties.parent;
+                //optionProperties.children[i] = childOptionProperties.parent;
             }
             if (optionProperties.children[i].GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional && optionProperties.children[i].GetComponent<OptionProperties>().isActive) {
                 foreach (var conditionalChild in optionProperties.children[i].GetComponent<OptionProperties>().conditionalChilds) {
