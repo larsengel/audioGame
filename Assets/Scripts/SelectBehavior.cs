@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using Unity.Collections;
 using UnityEngine;
 
 public class SelectBehavior : BaseSwipeBehavior {
@@ -98,10 +99,19 @@ public class SelectBehavior : BaseSwipeBehavior {
 
     void playConversation(GameObject selectedObject, System.Action<int> callBack) {
         AudioClips[] audioClips;
-        if (selectedObject.GetComponent<OptionProperties>().conversation) {
-            audioClips = selectedObject.GetComponent<OptionProperties>().conversation.GetComponent<ConversationProperties>().audioClips;
-        } else {
+        if (selectedObject.GetComponent<OptionProperties>().conversationObject) {
+            audioClips = selectedObject.GetComponent<OptionProperties>().conversationObject.GetComponent<ConversationProperties>().audioClips;
+        } else if (selectedObject.GetComponent<OptionProperties>().singleConversation)
+        {
+            AudioClips clip = new AudioClips();
+            clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversation;
+            audioClips = new AudioClips[]{clip};
+
+        }
+        else
+        {
             audioClips = new AudioClips[0];
+
         }
         conversationManager.isInConversation = true;
         StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, callBack));

@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class OptionProperties : MonoBehaviour {
 
@@ -21,7 +22,8 @@ public class OptionProperties : MonoBehaviour {
     public AudioClip readOption;
     public AudioClip music;
     public GameObject ambienceSound;
-    public GameObject conversation;
+    public AudioClip singleConversation;
+    [FormerlySerializedAs("conversation")] public GameObject conversationObject;
     public bool keepParentMusic;
     public bool keepParentAmbience;
 
