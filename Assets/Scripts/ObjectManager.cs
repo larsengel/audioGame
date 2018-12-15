@@ -6,6 +6,7 @@ public class ObjectManager : MonoBehaviour {
 
     public GameObject currentObject;
     public List<Variables> variables;
+    public List<string> roomsVisited;
 	
 	// Update is called once per frame
 	void Update () {
@@ -54,6 +55,11 @@ public class ObjectManager : MonoBehaviour {
                     }
                 }
             }
+        }
+
+        if (!roomsVisited.Contains(newObject.name))
+        {
+            roomsVisited.Add(newObject.name);
         }
 
         GetComponent<ObjectManager>().currentObject = newObject;
