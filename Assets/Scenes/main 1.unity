@@ -359,6 +359,82 @@ Prefab:
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
+--- !u!1001 &84123401
+Prefab:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 165945063}
+    m_Modifications:
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: optionsToDeactivate.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_RootOrder
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+      propertyPath: m_Name
+      value: 08_Return_to_room
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: objectName
+      value: Returntoroom
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 6fa4716f1c34e804d80e18308a95d193, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: optionsToDeactivate.Array.data[0]
+      value: 
+      objectReference: {fileID: 84123402}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
+  m_IsPrefabAsset: 0
+--- !u!1 &84123402 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+    type: 2}
+  m_PrefabInternal: {fileID: 84123401}
 --- !u!1 &88399471 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
@@ -441,7 +517,7 @@ Prefab:
         type: 2}
       propertyPath: children.Array.data[3]
       value: 
-      objectReference: {fileID: 460770991}
+      objectReference: {fileID: 84123402}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: children.Array.data[4]
@@ -528,6 +604,16 @@ Prefab:
       propertyPath: objectName
       value: Rosenheim Only Letter
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 241eeb06834d58a419ca9fa948f049d6, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 75b4706c171dd724096086015c35b358, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -868,6 +954,11 @@ Prefab:
       propertyPath: objectName
       value: Rosenheim Only Cleaned
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 241eeb06834d58a419ca9fa948f049d6, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1090,6 +1181,16 @@ Prefab:
       propertyPath: canLeaveRoom
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 172d2a907a8a5d14482e025c4f565866, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 78c2a3275f2e0814d9cb88fdc303500a, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1171,6 +1272,16 @@ Prefab:
       propertyPath: objectName
       value: Closet
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: db1f065584857ea47af150b831ca1cf4, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 981a0c999d032864986baab3affec22d, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1640,6 +1751,16 @@ Prefab:
       propertyPath: type
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 07346c7d003331943883728b6e69ba15, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: c2489f6ff2e8add4691c348440bf83c2, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1844,6 +1965,11 @@ Prefab:
       propertyPath: type
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: be232aa4c569f9b4a9add5c93f1b0f71, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -1985,6 +2111,11 @@ Prefab:
       propertyPath: conditionalChilds.Array.data[3].necessaryVariables.Array.data[1]
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 241eeb06834d58a419ca9fa948f049d6, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -2283,6 +2414,16 @@ Prefab:
       propertyPath: type
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 2cb8f1993785db54fb37b9d958072fd2, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: da0e48d788deeec4882f102e14943b15, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -2435,6 +2576,16 @@ Prefab:
       propertyPath: objectName
       value: Rosenheim Nothing
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 241eeb06834d58a419ca9fa948f049d6, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 5d11bb7b0c58d814aaebd748dcee7e9e, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -2748,6 +2899,16 @@ Prefab:
       propertyPath: optionsToDeactivate.Array.data[0]
       value: 
       objectReference: {fileID: 851781784}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: a824aa3bd078c4743a4430869310b3e8, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: conversationObject
+      value: 
+      objectReference: {fileID: 1132940148}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -2812,7 +2973,7 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
       propertyPath: m_Name
-      value: 02_White_Shirt
+      value: 02_Red_Shirt
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
@@ -2827,7 +2988,7 @@ Prefab:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: objectName
-      value: White Shirt
+      value: Red Shirt
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
@@ -2849,6 +3010,11 @@ Prefab:
       propertyPath: optionsToDeactivate.Array.data[0]
       value: 
       objectReference: {fileID: 899097715}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 155da620332ff4f45b2b84129127d450, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -2986,6 +3152,16 @@ Prefab:
       propertyPath: type
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 1a7787e8e505ada4bb80535b942435b3, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: 7b072c0b59db98b4b820fd2651376ce2, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -3965,6 +4141,11 @@ Prefab:
       propertyPath: variablesToSet.Array.size
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: optionsToDeactivate.Array.size
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -4019,13 +4200,33 @@ Prefab:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: type
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: variablesToSet.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 3d145e48fa0faf743b2e8ec846e338fa, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: optionsToDeactivate.Array.data[0]
+      value: 
+      objectReference: {fileID: 556478250}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: optionsToDeactivate.Array.data[1]
+      value: 
+      objectReference: {fileID: 2003817319}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: newRoom
+      value: 
+      objectReference: {fileID: 497349081}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -4350,6 +4551,16 @@ Prefab:
       propertyPath: optionsToDeactivate.Array.data[0]
       value: 
       objectReference: {fileID: 1729254506}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: a497cb5d1ba77994e8b14b0e1c3d839d, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: d33b654edad45054f94ea876ea59c8cb, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -4434,7 +4645,7 @@ Prefab:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
       propertyPath: type
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 2}
@@ -4446,6 +4657,21 @@ Prefab:
       propertyPath: optionsToActivate.Array.data[0]
       value: 
       objectReference: {fileID: 772210813}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 40b42840f3fb9064ca4f341b5c6f3070, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: singleConversation
+      value: 
+      objectReference: {fileID: 8300000, guid: f63b7d6a846282a4b8c69a5a718cb2ad, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: newRoom
+      value: 
+      objectReference: {fileID: 497349081}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -4572,6 +4798,11 @@ Prefab:
       propertyPath: conditionalChilds.Array.data[1].child
       value: 
       objectReference: {fileID: 910394292}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 2689989b290aa7f4d857fd5485293ea3, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -4894,7 +5125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fb5d009d5d2fe446a3cf96681e069c4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  currentObject: {fileID: 518255747}
+  currentObject: {fileID: 460770991}
   variables: 
 --- !u!114 &1965590574
 MonoBehaviour:
@@ -5006,6 +5237,11 @@ Prefab:
       propertyPath: children.Array.data[0]
       value: 
       objectReference: {fileID: 556478250}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: fa4d9e3124c2c8f4190729836dd22c0e, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
@@ -5097,6 +5333,11 @@ Prefab:
       propertyPath: objectName
       value: Rosenheim Letter and Cleaned
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 2}
+      propertyPath: readOption
+      value: 
+      objectReference: {fileID: 8300000, guid: 241eeb06834d58a419ca9fa948f049d6, type: 3}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 2}
   m_IsPrefabAsset: 0
