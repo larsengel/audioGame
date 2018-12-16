@@ -21,7 +21,6 @@ public class SelectBehavior : BaseSwipeBehavior {
 	
 	// Update is called once per frame
 	void Update () {
-
         if (Input.GetMouseButtonDown(0) && !conversationManager.isInConversation) {
             fingerUpPosition = Input.mousePosition;
             fingerDownPosition = Input.mousePosition;
@@ -45,12 +44,15 @@ public class SelectBehavior : BaseSwipeBehavior {
             GameObject selectedObject = children[scrollBehavior.itemNumber];
             OptionProperties optionProterties = selectedObject.GetComponent<OptionProperties>();
 
+            Debug.Log(objectManager.currentObject.GetComponent<OptionProperties>().children.Length);
+            Debug.Log(objectManager.currentObject.GetComponent<OptionProperties>().objectName);
+
             // 1. Switch room
             if (optionProterties.type == OptionTypesEnum.Room) {
                 objectManager.switchObject(selectedObject, false);
             } else if (optionProterties.type == OptionTypesEnum.SwitchRoom) {
                 objectManager.switchObject(optionProterties.newRoom, false);
-            }
+            } 
             
             // 2. Play Conversation and wait for it to finish (do rest in callback)
             playConversation(selectedObject, (int i) => {
@@ -87,8 +89,31 @@ public class SelectBehavior : BaseSwipeBehavior {
                     objectManager.switchObject(parent, false);
                 }
 
+                for (int j = 0; j < objectManager.currentObject.GetComponent<OptionProperties>().children.Length; j++) {
+                    Debug.Log("Child " + j);
+                    OptionProperties childOptionProperties = objectManager.currentObject.GetComponent<OptionProperties>().children[j].GetComponent<OptionProperties>();
+
+                    if (childOptionProperties.isConditional) {
+                        objectManager.currentObject.GetComponent<OptionProperties>().children[j] = childOptionProperties.parent;
+                    }
+                    if (objectManager.currentObject.GetComponent<OptionProperties>().children[j].GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional
+                        && objectManager.currentObject.GetComponent<OptionProperties>().children[j].GetComponent<OptionProperties>().isActive) {
+                        foreach (var conditionalChild in objectManager.currentObject.GetComponent<OptionProperties>().children[j].GetComponent<OptionProperties>().conditionalChilds) {
+                            bool valid = true;
+                            foreach (var necessaryVariable in conditionalChild.necessaryVariables) {
+                                if (!objectManager.variables.Contains(necessaryVariable)) {
+                                    valid = false;
+                                }
+                            }
+                            if (valid) {
+                                objectManager.currentObject.GetComponent<OptionProperties>().children[j] = conditionalChild.child;
+                            }
+                        }
+                    }
+                }
+
             });
-            // 3. Reset variables for checking of hold
+            // 4. Reset variables for checking of hold
             timer = float.PositiveInfinity;
             holding = false;
         }

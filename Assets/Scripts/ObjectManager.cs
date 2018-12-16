@@ -37,26 +37,6 @@ public class ObjectManager : MonoBehaviour {
         }
         GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = optionProperties.children[0].GetComponent<OptionProperties>().objectName;
 
-        for (int i = 0; i < optionProperties.children.Length; i++) {
-            OptionProperties childOptionProperties = optionProperties.children[i].GetComponent<OptionProperties>();
-            if (childOptionProperties.isConditional) {
-                //optionProperties.children[i] = childOptionProperties.parent;
-            }
-            if (optionProperties.children[i].GetComponent<OptionProperties>().type == OptionTypesEnum.Conditional && optionProperties.children[i].GetComponent<OptionProperties>().isActive) {
-                foreach (var conditionalChild in optionProperties.children[i].GetComponent<OptionProperties>().conditionalChilds) {
-                    bool valid = true;
-                    foreach (var necessaryVariable in conditionalChild.necessaryVariables) {
-                        if (!variables.Contains(necessaryVariable)) {
-                            valid = false;
-                        }
-                    }
-                    if (valid) {
-                        optionProperties.children[i] = conditionalChild.child;
-                    }
-                }
-            }
-        }
-
         GetComponent<ObjectManager>().currentObject = newObject;
     }
 }
