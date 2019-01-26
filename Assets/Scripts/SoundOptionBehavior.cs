@@ -11,11 +11,6 @@ public class SoundOptionBehavior : MonoBehaviour {
 	void Start () {
         source = GetComponent<AudioSource>();
     }
-	
-	// Update is called once per frame
-	void Update () {
-		
-	}
 
     public void PlaySound(AudioClip sound) {
         source.clip = sound;
@@ -43,6 +38,7 @@ public class SoundOptionBehavior : MonoBehaviour {
             while (source.isPlaying) {
                 if (skipSound) {
                     skipSound = false;
+                    source.Stop();
                     break;
                 }
                 yield return null;

@@ -2,12 +2,12 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class DoubleTapBehavior : BaseSwipeBehavior {
+public abstract class AbstractDoubleTapBehavior : BaseSwipeBehavior {
 
     float timer;
     bool tappedOnce;
 
-    float timeToTap = 0.5f;
+    float timeToTap = 0.25f;
 
     // Use this for initialization
     void Start () {
@@ -16,9 +16,11 @@ public class DoubleTapBehavior : BaseSwipeBehavior {
 	
 	// Update is called once per frame
 	void Update () {
-        if (Input.GetMouseButtonDown(0) && conversationManager.isInConversation) {         
+        if (Input.GetMouseButtonDown(0) && !conversationManager.isInConversation) {
+            Debug.Log("Tapped Once");
             if (tappedOnce) {
-                conversationSource.SkipSound();
+                execute();
+                Debug.Log("Tapped Twice");
                 resetTap();
             } else {
                 timer = Time.time;
@@ -35,4 +37,6 @@ public class DoubleTapBehavior : BaseSwipeBehavior {
         tappedOnce = false;
         timer = float.PositiveInfinity;
     }
+
+    public abstract void execute();
 }
