@@ -140,10 +140,19 @@ public class SelectBehavior : BaseSwipeBehavior {
             }
         } else if (selectedObject.GetComponent<OptionProperties>().singleConversation)
         {
-            AudioClips clip = new AudioClips();
-            clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversation;
-            audioClips = new AudioClips[]{clip};
-
+            if (objectManager.roomsVisited.Contains(selectedObject.name) 
+                && selectedObject.GetComponent<OptionProperties>().singleConversationSecondVisit != null)
+            {
+                AudioClips clip = new AudioClips();
+                clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversationSecondVisit;
+                audioClips = new AudioClips[]{clip};
+            }
+            else
+            {
+                AudioClips clip = new AudioClips();
+                clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversation;
+                audioClips = new AudioClips[]{clip};
+            }
         }
         else
         {
