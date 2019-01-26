@@ -23,6 +23,7 @@ public class OptionProperties : MonoBehaviour {
     public AudioClip music;
     public GameObject ambienceSound;
     public AudioClip singleConversation;
+    public AudioClip singleConversationSecondVisit;
     [FormerlySerializedAs("conversation")] public GameObject conversationObject;
     public bool keepParentMusic;
     public bool keepParentAmbience;

@@ -5,5 +5,6 @@
     hasBread,
     hasLetter,
     questStarted,
-    hasSword
+    hasSword,
+    hasShoes
 };
