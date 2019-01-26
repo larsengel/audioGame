@@ -6,5 +6,7 @@
     hasLetter,
     questStarted,
     hasSword,
-    hasShoes
+    hasShoes,
+    metMargal,
+    heardRumors
 };
