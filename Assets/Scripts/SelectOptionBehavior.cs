@@ -95,7 +95,15 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
             }
         } else if (selectedObject.GetComponent<OptionProperties>().singleConversation) {
             AudioClips clip = new AudioClips();
-            clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversation;
+            if (objectManager.roomsVisited.Contains(selectedObject.name)
+                && selectedObject.GetComponent<OptionProperties>().singleConversationSecondVisit != null)
+            {
+                clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversationSecondVisit;
+            }
+            else
+            {
+                clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversation;
+            }
             audioClips = new AudioClips[] { clip };
 
         } else {
