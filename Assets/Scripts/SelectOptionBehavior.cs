@@ -4,8 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class SelectOptionBehavior : AbstractDoubleTapBehavior {
-
-    public override void execute() {
+    protected override void Execute() {
         GameObject oldObject = objectManager.currentObject;
         GameObject[] children = oldObject.GetComponent<OptionProperties>().children;
         ScrollBehavior scrollBehavior = GetComponent<ScrollBehavior>();

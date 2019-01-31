@@ -4,13 +4,12 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class SkipConversationBehavior : AbstractSwipeBehavior {
-
-    public override void SendScroll(SwipeDirection direction) {
+    protected override void SendScroll(SwipeDirection direction) {
         conversationSource.SkipSound();
         conversationManager.isInConversation = false;
     }
 
-    protected override bool allowedDuringConversation() {
+    protected override bool AllowedDuringConversation() {
         return true;
     }
 
