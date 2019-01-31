@@ -8,15 +8,7 @@ public class ConversationProperties : MonoBehaviour {
 
 	public AudioClips[] clipsSecondVisit;
 
-	// Use this for initialization
-	void Start () {
-		
-	}
-	
-	// Update is called once per frame
-	void Update () {
-		
-	}
+	public ConditionalConversation[] conditionalConversations;
 
 }
 
@@ -25,4 +17,11 @@ public class AudioClips {
     public AudioClip clip;
     [Range(0.1f, 1f)]
     public float volume = 1f;
+}
+
+[System.Serializable]
+public class ConditionalConversation
+{
+	public AudioClips[] clips;
+	public Variables[] necessaryVariables;
 }
