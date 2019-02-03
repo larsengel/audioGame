@@ -7,7 +7,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
     
     public int itemNumber = 0;
 
-    public override void SendScroll(SwipeDirection direction) {
+    protected override void SendScroll(SwipeDirection direction) {
         OptionProperties optionProperties = objectManager.currentObject.GetComponent<OptionProperties>();
         if (optionProperties.children.Length > 0) {
             if (direction == SwipeDirection.Up && itemNumber >= 0) {
@@ -45,7 +45,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
         }
     }
 
-    protected override bool allowedDuringConversation() {
+    protected override bool AllowedDuringConversation() {
         return false;
     }
 }

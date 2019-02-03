@@ -1,42 +1,33 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
 public abstract class AbstractDoubleTapBehavior : BaseSwipeBehavior {
 
-    float timer;
-    bool tappedOnce;
+    private const float TimeToTap = 0.25f;
 
-    float timeToTap = 0.25f;
+    private float _timer;
+    private bool _tappedOnce;
 
-    // Use this for initialization
-    void Start () {
-		
-	}
-	
-	// Update is called once per frame
-	void Update () {
+    // Update is called once per frame
+    private void Update () {
         if (Input.GetMouseButtonDown(0) && !conversationManager.isInConversation) {
-            Debug.Log("Tapped Once");
-            if (tappedOnce) {
-                execute();
-                Debug.Log("Tapped Twice");
-                resetTap();
+            if (_tappedOnce) {
+                Execute();
+                ResetTap();
             } else {
-                timer = Time.time;
-                tappedOnce = true;
+                _timer = Time.time;
+                _tappedOnce = true;
             }
         }
 
-        if (Time.time - timer > timeToTap) {
-            resetTap();
+        if (Time.time - _timer > TimeToTap) {
+            ResetTap();
         }
     }
 
-    void resetTap() {
-        tappedOnce = false;
-        timer = float.PositiveInfinity;
+    private void ResetTap() {
+        _tappedOnce = false;
+        _timer = float.PositiveInfinity;
     }
 
-    public abstract void execute();
+    protected abstract void Execute();
 }

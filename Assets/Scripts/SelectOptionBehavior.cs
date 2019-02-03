@@ -4,8 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class SelectOptionBehavior : AbstractDoubleTapBehavior {
-
-    public override void execute() {
+    protected override void Execute() {
         GameObject oldObject = objectManager.currentObject;
         GameObject[] children = oldObject.GetComponent<OptionProperties>().children;
         ScrollBehavior scrollBehavior = GetComponent<ScrollBehavior>();
@@ -84,11 +83,33 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
     }
 
     void playConversation(GameObject selectedObject, System.Action<int> callBack) {
-        AudioClips[] audioClips;
+        AudioClips[] audioClips = null;
         if (selectedObject.GetComponent<OptionProperties>().conversationObject) {
             ConversationProperties properties = selectedObject.GetComponent<OptionProperties>().conversationObject
                 .GetComponent<ConversationProperties>();
-            if (objectManager.roomsVisited.Contains(selectedObject.name) && properties.clipsSecondVisit != null) {
+
+            if (properties.conditionalConversations.Length > 0)
+            {
+                foreach (var conditionalConversation in properties.conditionalConversations)
+                {
+                    bool valid = true;
+                    foreach (var necessaryVariable in conditionalConversation.necessaryVariables) {
+                        if (!objectManager.variables.Contains(necessaryVariable)) {
+                            valid = false;
+                        }
+                    }
+                    if (valid)
+                    {
+                        audioClips = conditionalConversation.clips;
+                        break;
+                    }
+                }
+
+                if (audioClips == null)
+                {
+                    audioClips = new AudioClips[0];
+                }
+            } else if (objectManager.roomsVisited.Contains(selectedObject.name) && properties.clipsSecondVisit != null) {
                 audioClips = properties.clipsSecondVisit;
             } else {
                 audioClips = properties.audioClips;
@@ -104,11 +125,10 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
             {
                 clip.clip = selectedObject.GetComponent<OptionProperties>().singleConversation;
             }
-            audioClips = new AudioClips[] { clip };
+            audioClips = new[] { clip };
 
         } else {
             audioClips = new AudioClips[0];
-
         }
         conversationManager.isInConversation = true;
         StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, callBack));
