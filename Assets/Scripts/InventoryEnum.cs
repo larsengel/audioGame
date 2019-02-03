@@ -8,5 +8,7 @@
     hasSword,
     hasShoes,
     metMargal,
-    heardRumors
+    heardRumors,
+    talkedToBarfrau,
+    investigatedShelve
 };
