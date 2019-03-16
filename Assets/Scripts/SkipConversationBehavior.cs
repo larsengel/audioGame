@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
-using MoreMountains.NiceVibrations;
-using UnityEngine;
+﻿using MoreMountains.NiceVibrations;
 
 public class SkipConversationBehavior : AbstractSwipeBehavior {
     protected override void SendScroll(SwipeDirection direction) {
