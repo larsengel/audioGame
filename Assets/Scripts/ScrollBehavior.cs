@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using System;
+using MoreMountains.NiceVibrations;
 
 public class ScrollBehavior : AbstractSwipeBehavior {
     
@@ -15,7 +16,8 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                 if (itemNumber < 0) {
                     itemNumber = optionProperties.children.Length - 1;
                 }
-                //Handheld.Vibrate();
+                MMVibrationManager.Haptic (HapticTypes.LightImpact);
+
                 AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
             } else if (direction == SwipeDirection.Down && itemNumber < optionProperties.children.Length) {
@@ -23,7 +25,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                 if (itemNumber == optionProperties.children.Length) {
                     itemNumber = 0;
                 }
-                //Handheld.Vibrate();
+                MMVibrationManager.Haptic (HapticTypes.LightImpact);
                 AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
             }
@@ -41,7 +43,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
             GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
             objectManager.switchObject(optionProperties.parent, true);
            
-            //Handheld.Vibrate();
+            MMVibrationManager.Haptic (HapticTypes.LightImpact);
         }
     }
 

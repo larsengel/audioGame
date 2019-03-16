@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections;
 using System.Collections.Generic;
+using MoreMountains.NiceVibrations;
 using UnityEngine;
 
 public class SelectOptionBehavior : AbstractDoubleTapBehavior {
@@ -13,6 +14,9 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
 
         Debug.Log(objectManager.currentObject.GetComponent<OptionProperties>().children.Length);
         Debug.Log(objectManager.currentObject.GetComponent<OptionProperties>().objectName);
+        
+        MMVibrationManager.Haptic (HapticTypes.MediumImpact);
+
 
         // 1. Switch room
         if (optionProterties.type == OptionTypesEnum.Room) {
