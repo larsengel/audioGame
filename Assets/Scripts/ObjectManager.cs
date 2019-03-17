@@ -84,7 +84,9 @@ public class ObjectManager : MonoBehaviour {
             {
                 var childOptionProperties = t.children[i].GetComponent<OptionProperties>();
                 if (childOptionProperties.type != OptionTypesEnum.Conditional) continue;
-                foreach (var conditionalChild in childOptionProperties.conditionalChilds) {
+                foreach (var conditionalChild in childOptionProperties.conditionalChilds)
+                {
+                    conditionalChild.child.GetComponent<OptionProperties>().isActive = childOptionProperties.isActive; // set conditional child active state like parent 
                     var valid = true;
                     foreach (var necessaryVariable in conditionalChild.necessaryVariables) {
                         if (!variables.Contains(necessaryVariable)) {
@@ -94,7 +96,6 @@ public class ObjectManager : MonoBehaviour {
 
                     if (!valid) continue;
                     t.children[i] = conditionalChild.child;
-                    break;
                 }
             }
         }
@@ -112,8 +113,8 @@ public class ObjectManager : MonoBehaviour {
                     Debug.LogError("Empty child in node " + t.name);                  
                 }
                 var childProperties = t.children[i].GetComponent<OptionProperties>();
-                if (!childProperties.isConditional) continue;
-                Debug.Log("Resetting node " + t.children[i].name + " to parent conditonal " + childProperties.parent.name);
+                if (!childProperties.isConditional) continue;               
+                Debug.Log("Resetting node " + t.children[i].name + " to parent conditional " + childProperties.parent.name);
                 t.children[i] = childProperties.parent;
             }
         }
