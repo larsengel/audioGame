@@ -6,8 +6,16 @@ public class ObjectManager : MonoBehaviour {
     public GameObject currentObject;
     public List<Variables> variables;
     public List<string> roomsVisited;
-	
-	// Update is called once per frame
+    private SoundOptionBehavior musicBehavior;
+
+    private void Start()
+    {
+        musicBehavior = GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>();
+        musicBehavior.PlaySound(currentObject.GetComponent<OptionProperties>().music);
+        checkConditions();
+    }
+
+    // Update is called once per frame
 	void Update () {
         GetComponent<TextMesh>().text = "Current: " + currentObject.name;		
 	}
@@ -32,10 +40,82 @@ public class ObjectManager : MonoBehaviour {
 
         if (!keepPreviousMusic) {
             AudioClip sound = newObject.GetComponent<OptionProperties>().music;
-            GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>().PlaySound(sound);
+            musicBehavior.PlaySound(sound);
         }
         GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = optionProperties.children[0].GetComponent<OptionProperties>().objectName;
 
         GetComponent<ObjectManager>().currentObject = newObject;
+    }
+    
+    public void activateOrDeactivateOptions(OptionProperties optionProperties)
+    {
+        foreach (var option in optionProperties.optionsToActivate) {
+            option.GetComponent<OptionProperties>().isActive = true;
+            if (option.GetComponent<OptionProperties>().type != OptionTypesEnum.Conditional) continue;
+            foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds) {
+                conditionalChild.child.GetComponent<OptionProperties>().isActive = true;
+            }
+        }
+
+        foreach (var option in optionProperties.optionsToDeactivate) {
+            option.GetComponent<OptionProperties>().isActive = false;
+            if (option.GetComponent<OptionProperties>().type != OptionTypesEnum.Conditional) continue;
+            foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds) {
+                conditionalChild.child.GetComponent<OptionProperties>().isActive = false;
+            }
+        }
+    }
+
+    public void setVariables(OptionProperties optionProperties)
+    {
+        foreach (var item in optionProperties.variablesToSet) {
+            variables.Add(item);
+        }
+    }
+    
+    public void checkConditions()
+    {
+        var allNodes = FindObjectsOfType<OptionProperties>();
+        resetConditions(allNodes);
+        allNodes = FindObjectsOfType<OptionProperties>();
+        foreach (var t in allNodes)
+        {
+            for (var i = 0; i < t.children.Length; i++)
+            {
+                var childOptionProperties = t.children[i].GetComponent<OptionProperties>();
+                if (childOptionProperties.type != OptionTypesEnum.Conditional) continue;
+                foreach (var conditionalChild in childOptionProperties.conditionalChilds) {
+                    var valid = true;
+                    foreach (var necessaryVariable in conditionalChild.necessaryVariables) {
+                        if (!variables.Contains(necessaryVariable)) {
+                            valid = false;
+                        }
+                    }
+
+                    if (!valid) continue;
+                    t.children[i] = conditionalChild.child;
+                    break;
+                }
+            }
+        }
+    }
+
+    private void resetConditions(OptionProperties[] allNodes)
+    {
+        Debug.Log("---- RESET CONDITIONS -----");
+        foreach (var t in allNodes)
+        {
+            for (var i = 0; i < t.children.Length; i++)
+            {
+                if (t.children[i] == null)
+                {
+                    Debug.LogError("Empty child in node " + t.name);                  
+                }
+                var childProperties = t.children[i].GetComponent<OptionProperties>();
+                if (!childProperties.isConditional) continue;
+                Debug.Log("Resetting node " + t.children[i].name + " to parent conditonal " + childProperties.parent.name);
+                t.children[i] = childProperties.parent;
+            }
+        }
     }
 }
