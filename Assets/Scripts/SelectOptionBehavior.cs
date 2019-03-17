@@ -10,7 +10,7 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
         var selectedObject = children[scrollBehavior.itemNumber];
         var optionProperties = selectedObject.GetComponent<OptionProperties>();
         
-        MMVibrationManager.Haptic (HapticTypes.MediumImpact);
+        MMVibrationManager.Haptic (HapticTypes.HeavyImpact);
 
         // 1. Switch room
         switch (optionProperties.type)

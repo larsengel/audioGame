@@ -13,7 +13,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                 if (itemNumber < 0) {
                     itemNumber = optionProperties.children.Length - 1;
                 }
-                MMVibrationManager.Haptic (HapticTypes.LightImpact);
+                MMVibrationManager.Haptic (HapticTypes.MediumImpact);
 
                 AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
@@ -22,7 +22,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                 if (itemNumber == optionProperties.children.Length) {
                     itemNumber = 0;
                 }
-                MMVibrationManager.Haptic (HapticTypes.LightImpact);
+                MMVibrationManager.Haptic (HapticTypes.MediumImpact);
                 AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
             }
@@ -40,7 +40,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
             GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
             objectManager.switchObject(optionProperties.parent, true);
            
-            MMVibrationManager.Haptic (HapticTypes.LightImpact);
+            MMVibrationManager.Haptic (HapticTypes.HeavyImpact);
         }
     }
 
