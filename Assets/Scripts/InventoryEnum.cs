@@ -8,6 +8,8 @@
     hasSword,
     hasShoes,
     metMargal,
+    helpMargalFree,
+    helpMargalPaid,
     heardRumors,
     talkedToBarfrau,
     investigatedShelve
