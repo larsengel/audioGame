@@ -86,7 +86,7 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
             audioClips = new AudioClips[0];
         }
         conversationManager.isInConversation = true;
-        StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, callBack));
+        StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, conversationSource.GetComponent<AudioSource>(), callBack));
         if (!objectManager.roomsVisited.Contains(selectedObject.name)) {
             objectManager.roomsVisited.Add(selectedObject.name);
         }

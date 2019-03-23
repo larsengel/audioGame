@@ -4,7 +4,7 @@ using UnityEngine.Serialization;
 
 public class OptionProperties : MonoBehaviour {
 
-    [Header("General Settings")]
+    [Header("------------ General Settings ------------")]
     public string objectName;
     // Defines the type on an object
     public OptionTypesEnum type;
@@ -16,17 +16,20 @@ public class OptionProperties : MonoBehaviour {
     public bool isConditional;
 
 
-    [Header("Audio Settings")]
+    [Header("------------ Audio Settings ------------")]
     public AudioClip readOption;
     public AudioClip music;
+    [Range(0.01f, 0.1f)]
+    public float musicVolume = SoundOptionBehavior.MAX_VOLUME;
     public GameObject ambienceSound;
+    public GameObject roomTransition;
     public AudioClip singleConversation;
     public AudioClip singleConversationSecondVisit;
     [FormerlySerializedAs("conversation")] public GameObject conversationObject;
     public bool keepParentMusic;
     public bool keepParentAmbience;
 
-    [Header("Interactions")]
+    [Header("------------ Interactions ------------")]
     public GameObject parent;
     public GameObject[] children;
     // Set this for OptionTypesEnum.SwitchRoom to directly switch a room

@@ -1,66 +1,82 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-public class ObjectManager : MonoBehaviour {
-
+public class ObjectManager : MonoBehaviour
+{
     public GameObject currentObject;
     public List<Variables> variables;
     public List<string> roomsVisited;
     private SoundOptionBehavior musicBehavior;
+    private TransitionManager transitionManager;
 
     private void Start()
     {
         musicBehavior = GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>();
         musicBehavior.PlaySound(currentObject.GetComponent<OptionProperties>().music);
+        transitionManager = GetComponent<TransitionManager>();
         checkConditions();
+        
     }
 
     // Update is called once per frame
-	void Update () {
-        GetComponent<TextMesh>().text = "Current: " + currentObject.name;		
-	}
+    void Update()
+    {
+        GetComponent<TextMesh>().text = "Current: " + currentObject.name;
+    }
 
-    public void switchObject(GameObject newObject, bool goingBack) {
-        GameObject oldObject = GetComponent<ObjectManager>().currentObject;
-        ScrollBehavior scrollBehavior = GetComponent<ScrollBehavior>();
+    public void switchObject(GameObject newObject, bool goingBack)
+    {
+        var oldObject = GetComponent<ObjectManager>().currentObject;
+        var scrollBehavior = GetComponent<ScrollBehavior>();
         scrollBehavior.holding = false;
         scrollBehavior.itemNumber = 0;
 
-        OptionProperties optionProperties = newObject.GetComponent<OptionProperties>();
+        var oldRoomOptionProperties = oldObject.GetComponent<OptionProperties>();
+        var newRoomOptionProperties = newObject.GetComponent<OptionProperties>();
 
-        bool keepPreviousAmbience = goingBack ? oldObject.GetComponent<OptionProperties>().keepParentAmbience : optionProperties.keepParentAmbience;
-        bool keepPreviousMusic = goingBack ? oldObject.GetComponent<OptionProperties>().keepParentMusic : optionProperties.keepParentMusic;
+        var keepPreviousAmbience = goingBack
+            ? oldRoomOptionProperties.keepParentAmbience
+            : newRoomOptionProperties.keepParentAmbience;
+        var keepPreviousMusic =
+            goingBack ? oldRoomOptionProperties.keepParentMusic : newRoomOptionProperties.keepParentMusic;
 
-        if (!keepPreviousAmbience) {
-            if (optionProperties.ambienceSound != null)
-                optionProperties.ambienceSound.GetComponent<AmbienceSoundBehavior>().StartAmbience();
-            if (oldObject.GetComponent<OptionProperties>().ambienceSound != null)
-                oldObject.GetComponent<OptionProperties>().ambienceSound.GetComponent<AmbienceSoundBehavior>().StopAmbience();
+        if (!keepPreviousAmbience)
+        {
+            if (newRoomOptionProperties.ambienceSound != null)
+                newRoomOptionProperties.ambienceSound.GetComponent<AmbienceSoundBehavior>().StartAmbience();
+            if (oldRoomOptionProperties.ambienceSound != null)
+                oldRoomOptionProperties.ambienceSound.GetComponent<AmbienceSoundBehavior>().StopAmbience();
         }
 
-        if (!keepPreviousMusic) {
-            AudioClip sound = newObject.GetComponent<OptionProperties>().music;
-            musicBehavior.PlaySound(sound);
+        if (!keepPreviousMusic)
+        {
+            transitionManager.doTransition(musicBehavior, oldRoomOptionProperties, newRoomOptionProperties);
         }
-        GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = optionProperties.children[0].GetComponent<OptionProperties>().objectName;
+
+        GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text =
+            newRoomOptionProperties.children[0].GetComponent<OptionProperties>().objectName;
 
         GetComponent<ObjectManager>().currentObject = newObject;
     }
-    
+
     public void activateOrDeactivateOptions(OptionProperties optionProperties)
     {
-        foreach (var option in optionProperties.optionsToActivate) {
+        foreach (var option in optionProperties.optionsToActivate)
+        {
             option.GetComponent<OptionProperties>().isActive = true;
             if (option.GetComponent<OptionProperties>().type != OptionTypesEnum.Conditional) continue;
-            foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds) {
+            foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds)
+            {
                 conditionalChild.child.GetComponent<OptionProperties>().isActive = true;
             }
         }
 
-        foreach (var option in optionProperties.optionsToDeactivate) {
+        foreach (var option in optionProperties.optionsToDeactivate)
+        {
             option.GetComponent<OptionProperties>().isActive = false;
             if (option.GetComponent<OptionProperties>().type != OptionTypesEnum.Conditional) continue;
-            foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds) {
+            foreach (var conditionalChild in option.GetComponent<OptionProperties>().conditionalChilds)
+            {
                 conditionalChild.child.GetComponent<OptionProperties>().isActive = false;
             }
         }
@@ -68,11 +84,12 @@ public class ObjectManager : MonoBehaviour {
 
     public void setVariables(OptionProperties optionProperties)
     {
-        foreach (var item in optionProperties.variablesToSet) {
+        foreach (var item in optionProperties.variablesToSet)
+        {
             variables.Add(item);
         }
     }
-    
+
     public void checkConditions()
     {
         var allNodes = FindObjectsOfType<OptionProperties>();
@@ -86,10 +103,13 @@ public class ObjectManager : MonoBehaviour {
                 if (childOptionProperties.type != OptionTypesEnum.Conditional) continue;
                 foreach (var conditionalChild in childOptionProperties.conditionalChilds)
                 {
-                    conditionalChild.child.GetComponent<OptionProperties>().isActive = childOptionProperties.isActive; // set conditional child active state like parent 
+                    conditionalChild.child.GetComponent<OptionProperties>().isActive =
+                        childOptionProperties.isActive; // set conditional child active state like parent 
                     var valid = true;
-                    foreach (var necessaryVariable in conditionalChild.necessaryVariables) {
-                        if (!variables.Contains(necessaryVariable)) {
+                    foreach (var necessaryVariable in conditionalChild.necessaryVariables)
+                    {
+                        if (!variables.Contains(necessaryVariable))
+                        {
                             valid = false;
                         }
                     }
@@ -110,11 +130,13 @@ public class ObjectManager : MonoBehaviour {
             {
                 if (t.children[i] == null)
                 {
-                    Debug.LogError("Empty child in node " + t.name);                  
+                    Debug.LogError("Empty child in node " + t.name);
                 }
+
                 var childProperties = t.children[i].GetComponent<OptionProperties>();
-                if (!childProperties.isConditional) continue;               
-                Debug.Log("Resetting node " + t.children[i].name + " to parent conditional " + childProperties.parent.name);
+                if (!childProperties.isConditional) continue;
+                Debug.Log("Resetting node " + t.children[i].name + " to parent conditional " +
+                          childProperties.parent.name);
                 t.children[i] = childProperties.parent;
             }
         }
