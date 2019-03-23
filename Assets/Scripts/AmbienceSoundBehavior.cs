@@ -19,7 +19,7 @@ public class AmbienceSoundBehavior : MonoBehaviour
             source.clip = ambienceSound.clip;
             source.volume = ambienceSound.volume;
             audioSources.Add(gameObj);
-            StartCoroutine(PlaySound(ambienceSound.intervalSeconds, source, ambienceSound.loop));
+            StartCoroutine(PlaySound(ambienceSound.intervalSeconds, source, ambienceSound.waitBeforeSound, ambienceSound.loop));
 
         }
     }
@@ -33,21 +33,17 @@ public class AmbienceSoundBehavior : MonoBehaviour
         }
     }
 
-    IEnumerator PlaySound(float interval, AudioSource source, bool loop = true)
+    IEnumerator PlaySound(float interval, AudioSource source, bool waitBeforeSound, bool loop = true)
     {
-        if (!loop)
-        {
+        if (waitBeforeSound)
             yield return new WaitForSeconds(interval);
-        }
-        if (active)
-        {
-            source.Play();
-            if (loop)
-            {
-                yield return new WaitForSeconds(interval);
-                StartCoroutine(PlaySound(interval, source));
-            }
-        }
+
+        if (!active) yield break;
+        source.Play();
+        if (!loop) yield break;
+        if (!waitBeforeSound)
+            yield return new WaitForSeconds(interval);
+        StartCoroutine(PlaySound(interval, source, waitBeforeSound));
     }
 }
 
@@ -56,6 +52,7 @@ public class AmbienceSound
 {
     public AudioClip clip;
     public bool loop;
+    public bool waitBeforeSound;
     public float intervalSeconds;
     [Range(0.1f, 1f)]
     public float volume = 1f;
