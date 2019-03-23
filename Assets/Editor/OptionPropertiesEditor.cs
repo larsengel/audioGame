@@ -37,6 +37,11 @@ public class OptionPropertiesEditor : Editor
                 EditorGUILayout.LabelField("");
                 EditorGUILayout.LabelField("------------ Switch Room ------------");
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("newRoom"), true);
+                EditorGUILayout.LabelField("");
+                EditorGUILayout.LabelField("------------ Interactions ------------");
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
             }
             else
             {
@@ -59,6 +64,11 @@ public class OptionPropertiesEditor : Editor
         ReadOptionGUI();
         MusicAndAmbienceGUI(option);
         ConversationGUI(option);
+        EditorGUILayout.LabelField("");
+        EditorGUILayout.LabelField("------------ Interactions ------------");
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
         EditorGUILayout.LabelField("");
         EditorGUILayout.LabelField("------------ Room Hierarchy ------------");
         EditorGUILayout.PropertyField(serializedObject.FindProperty("parent"), true);
