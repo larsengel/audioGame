@@ -32,6 +32,8 @@ public class OptionPropertiesEditor : Editor
             else if (option.type == OptionTypesEnum.SwitchRoom)
             {
                 ReadOptionGUI();
+                ConversationGUI(option);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("roomTransition"), true);
                 EditorGUILayout.LabelField("");
                 EditorGUILayout.LabelField("------------ Switch Room ------------");
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("newRoom"), true);
