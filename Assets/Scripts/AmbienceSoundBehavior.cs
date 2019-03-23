@@ -35,12 +35,18 @@ public class AmbienceSoundBehavior : MonoBehaviour
 
     IEnumerator PlaySound(float interval, AudioSource source, bool loop = true)
     {
-        yield return new WaitForSeconds(interval);
+        if (!loop)
+        {
+            yield return new WaitForSeconds(interval);
+        }
         if (active)
         {
             source.Play();
             if (loop)
+            {
+                yield return new WaitForSeconds(interval);
                 StartCoroutine(PlaySound(interval, source));
+            }
         }
     }
 }

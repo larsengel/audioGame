@@ -19,7 +19,7 @@ public class OptionProperties : MonoBehaviour {
     [Header("------------ Audio Settings ------------")]
     public AudioClip readOption;
     public AudioClip music;
-    [Range(0.01f, 0.1f)]
+    [Range(0.01f, 1f)]
     public float musicVolume = SoundOptionBehavior.MAX_VOLUME;
     public GameObject ambienceSound;
     public GameObject roomTransition;
