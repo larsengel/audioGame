@@ -2808,7 +2808,7 @@ PrefabInstance:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: isConditional
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}

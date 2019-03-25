@@ -134,7 +134,17 @@ public class ObjectManager : MonoBehaviour
                 }
 
                 var childProperties = t.children[i].GetComponent<OptionProperties>();
+                if (childProperties == null)
+                {
+                    Debug.LogError("No OptionProperties for child " + t.children[i].name);
+                    continue;
+                }
                 if (!childProperties.isConditional) continue;
+                if (childProperties.parent == null)
+                {
+                    Debug.LogError("Parent not set for conditional child node " + t.children[i].name);
+                    continue;
+                }
                 Debug.Log("Resetting node " + t.children[i].name + " to parent conditional " +
                           childProperties.parent.name);
                 t.children[i] = childProperties.parent;
