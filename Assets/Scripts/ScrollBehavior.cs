@@ -38,7 +38,12 @@ public class ScrollBehavior : AbstractSwipeBehavior {
 
         if (direction == SwipeDirection.Left && optionProperties.parent && optionProperties.canLeaveRoom) {
             GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
-            objectManager.switchObject(optionProperties.parent, true);
+            GameObject parent = optionProperties.parent;
+            if (optionProperties.isConditional)
+            {
+                parent = optionProperties.parent.GetComponent<OptionProperties>().parent;
+            }
+            objectManager.switchObject(parent, true);
            
             MMVibrationManager.Haptic (HapticTypes.HeavyImpact);
         }

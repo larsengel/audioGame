@@ -26,6 +26,9 @@ public class OptionPropertiesEditor : Editor
             } else if (option.type == OptionTypesEnum.Conditional)
             {
                 EditorGUILayout.LabelField("");
+                EditorGUILayout.LabelField("------------ Room Hierarchy ------------");
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("parent"), true);
+                EditorGUILayout.LabelField("");
                 EditorGUILayout.LabelField("------------ Conditional Children ------------");
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("conditionalChilds"), true);
             }
@@ -40,6 +43,10 @@ public class OptionPropertiesEditor : Editor
                 EditorGUILayout.LabelField("");
                 EditorGUILayout.LabelField("------------ Interactions ------------");
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("isConditional"), new GUIContent("Conditional Child"), true);
+                if (option.isConditional)
+                {
+                    EditorGUILayout.PropertyField(serializedObject.FindProperty("parent"), new GUIContent("Conditional Parent"), true);
+                }
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
@@ -83,6 +90,10 @@ public class OptionPropertiesEditor : Editor
         EditorGUILayout.LabelField("");
         EditorGUILayout.LabelField("------------ Interactions ------------");
         EditorGUILayout.PropertyField(serializedObject.FindProperty("isConditional"), new GUIContent("Conditional Child"), true);
+        if (option.isConditional)
+        {
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("parent"), new GUIContent("Conditional Parent"), true);
+        }
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
