@@ -39,6 +39,7 @@ public class OptionPropertiesEditor : Editor
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("newRoom"), true);
                 EditorGUILayout.LabelField("");
                 EditorGUILayout.LabelField("------------ Interactions ------------");
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("isConditional"), new GUIContent("Conditional Child"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
@@ -66,6 +67,7 @@ public class OptionPropertiesEditor : Editor
         ConversationGUI(option);
         EditorGUILayout.LabelField("");
         EditorGUILayout.LabelField("------------ Interactions ------------");
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("isConditional"), new GUIContent("Conditional Child"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
