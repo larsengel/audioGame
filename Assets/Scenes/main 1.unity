@@ -1154,7 +1154,7 @@ PrefabInstance:
         type: 3}
       propertyPath: audioClips.Array.data[1].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 46335070a0478084cb1400cf2efa17b8, type: 3}
+      objectReference: {fileID: 8300000, guid: a9aee034af5acda49be0752386fbe793, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: audioClips.Array.data[0].clip
@@ -5906,7 +5906,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_Name
-      value: 03_Wandschrank
+      value: 04_Wandschrank
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5938,7 +5938,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
@@ -9789,12 +9789,12 @@ PrefabInstance:
         type: 3}
       propertyPath: children.Array.data[2]
       value: 
-      objectReference: {fileID: 1205542725}
+      objectReference: {fileID: 1550697361}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: children.Array.data[3]
       value: 
-      objectReference: {fileID: 1550697361}
+      objectReference: {fileID: 1205542725}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: objectName
@@ -10952,7 +10952,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_Name
-      value: 04_Oberes Geschoss
+      value: 03_Oberes Geschoss
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10984,7 +10984,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
