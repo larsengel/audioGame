@@ -701,6 +701,7 @@ Transform:
   - {fileID: 1189227547}
   - {fileID: 2083719442}
   - {fileID: 193007381}
+  - {fileID: 1027590983}
   m_Father: {fileID: 1446005977}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -5648,101 +5649,6 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 899097714}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &910394291
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 1793808689}
-    m_Modifications:
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_Name
-      value: Leave_Room_hasShirt
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_RootOrder
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: newRoom
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: objectName
-      value: Leave Room has Shirt
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: readOption
-      value: 
-      objectReference: {fileID: 8300000, guid: 165afff84cd20564083d1675b176f3dc, type: 3}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: isConditional
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: parent
-      value: 
-      objectReference: {fileID: 1652751315}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: conversationObject
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: keepParentMusic
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
---- !u!1 &910394292 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-    type: 3}
-  m_PrefabInstance: {fileID: 910394291}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &942485459
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5967,6 +5873,140 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
+--- !u!1001 &1027590982
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 66955103}
+    m_Modifications:
+    - target: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_Name
+      value: leaveConditionOwnRoom
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[0].necessaryVariables.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[1].clips.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[0].clips.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[1].necessaryVariables.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[2].clips.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[0].clips.Array.data[0].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[1].clips.Array.data[0].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[1].necessaryVariables.Array.data[0]
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[2].clips.Array.data[0].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[2].clips.Array.data[0].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 9a2eace887c254ea2b19fe8fc3647851, type: 3}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[1].clips.Array.data[0].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: f4a2526cf4a8740419aa75e53f73fd83, type: 3}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[0].clips.Array.data[0].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 6106103bd9c9c41e89bfc636d3aa0054, type: 3}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_RootOrder
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
+--- !u!4 &1027590983 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e,
+    type: 3}
+  m_PrefabInstance: {fileID: 1027590982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1027590984 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e,
+    type: 3}
+  m_PrefabInstance: {fileID: 1027590982}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1059363573
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9603,7 +9643,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
       propertyPath: m_Name
-      value: leaveCloset
+      value: leaveConditionCloset
       objectReference: {fileID: 0}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
@@ -9726,97 +9766,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
---- !u!1001 &1649653857
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 1793808689}
-    m_Modifications:
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_Name
-      value: Leave_Room_hasShirtanShoes
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_RootOrder
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: type
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: newRoom
-      value: 
-      objectReference: {fileID: 497349081}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: objectName
-      value: Leave Room has ShirtandShoes
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: readOption
-      value: 
-      objectReference: {fileID: 8300000, guid: 165afff84cd20564083d1675b176f3dc, type: 3}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: isConditional
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: parent
-      value: 
-      objectReference: {fileID: 1652751315}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: conversationObject
-      value: 
-      objectReference: {fileID: 1206724201}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: keepParentMusic
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
---- !u!1 &1649653858 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-    type: 3}
-  m_PrefabInstance: {fileID: 1649653857}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1652751315 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
@@ -10715,6 +10664,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
+      propertyPath: leaveRoomConditions.necessaryVariablesToLeave.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 3}
       propertyPath: parent
       value: 
       objectReference: {fileID: 460770991}
@@ -10731,7 +10685,7 @@ PrefabInstance:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: type
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
@@ -10742,7 +10696,7 @@ PrefabInstance:
         type: 3}
       propertyPath: newRoom
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 497349081}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: isActive
@@ -10762,27 +10716,27 @@ PrefabInstance:
         type: 3}
       propertyPath: conditionalChilds.Array.data[0].child
       value: 
-      objectReference: {fileID: 1881940995}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: conditionalChilds.Array.data[1].child
       value: 
-      objectReference: {fileID: 910394292}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: readOption
       value: 
-      objectReference: {fileID: 8300000, guid: 2689989b290aa7f4d857fd5485293ea3, type: 3}
+      objectReference: {fileID: 8300000, guid: 165afff84cd20564083d1675b176f3dc, type: 3}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: conditionalChilds.Array.data[2].child
       value: 
-      objectReference: {fileID: 2029083736}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: conditionalChilds.Array.data[3].child
       value: 
-      objectReference: {fileID: 1649653858}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: conditionalChilds.Array.data[2].necessaryVariables.Array.data[0]
@@ -10797,20 +10751,24 @@ PrefabInstance:
         type: 3}
       propertyPath: conversationObject
       value: 
-      objectReference: {fileID: 1363959339}
+      objectReference: {fileID: 1206724201}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: keepParentMusic
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 3}
+      propertyPath: leaveRoomConditions.necessaryVariablesToLeave.Array.data[1]
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 3}
+      propertyPath: leaveRoomConditions.conversation
+      value: 
+      objectReference: {fileID: 1027590984}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
---- !u!4 &1793808689 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-    type: 3}
-  m_PrefabInstance: {fileID: 1793808688}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1815577528 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e,
@@ -10834,96 +10792,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
     type: 3}
   m_PrefabInstance: {fileID: 1419866612}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &1881940994
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 1793808689}
-    m_Modifications:
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_Name
-      value: Leave_Room_nothin
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_RootOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: objectName
-      value: Leave Room Nothing
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: readOption
-      value: 
-      objectReference: {fileID: 8300000, guid: 165afff84cd20564083d1675b176f3dc, type: 3}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: isConditional
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: parent
-      value: 
-      objectReference: {fileID: 1652751315}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: conversationObject
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: keepParentMusic
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
---- !u!1 &1881940995 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-    type: 3}
-  m_PrefabInstance: {fileID: 1881940994}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1889052055
 PrefabInstance:
@@ -11698,101 +11566,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
     type: 3}
   m_PrefabInstance: {fileID: 1666498446}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &2029083735
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 1793808689}
-    m_Modifications:
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_Name
-      value: Leave_Room_hasShoes
-      objectReference: {fileID: 0}
-    - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
-      propertyPath: m_RootOrder
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: newRoom
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: objectName
-      value: Leave Room has Shoes
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: readOption
-      value: 
-      objectReference: {fileID: 8300000, guid: 165afff84cd20564083d1675b176f3dc, type: 3}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: isConditional
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: parent
-      value: 
-      objectReference: {fileID: 1652751315}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: conversationObject
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-        type: 3}
-      propertyPath: keepParentMusic
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
---- !u!1 &2029083736 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
-    type: 3}
-  m_PrefabInstance: {fileID: 2029083735}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2039021603 stripped
 GameObject:

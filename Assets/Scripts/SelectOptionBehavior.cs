@@ -12,6 +12,7 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
         
         MMVibrationManager.Haptic (HapticTypes.HeavyImpact);
 
+        var canSwitchRoom = true;
         // 1. Switch room
         switch (optionProperties.type)
         {
@@ -19,10 +20,30 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
                 objectManager.switchObject(selectedObject, false);
                 break;
             case OptionTypesEnum.SwitchRoom:
-                objectManager.switchObject(optionProperties.newRoom, false);
+                canSwitchRoom = new ConditionsEvaluator().evaluateConditions(objectManager.variables,
+                    optionProperties.leaveRoomConditions.necessaryVariablesToLeave);
+                if (!canSwitchRoom)
+                {
+                    conversationManager.playConversation(
+                        optionProperties.name,
+                        null,
+                        null,
+                        optionProperties.leaveRoomConditions.conversation, 
+                        (int i) =>
+                        {
+                            conversationManager.isInConversation = false;
+                        });
+                }
+                else
+                {
+                    objectManager.switchObject(optionProperties.newRoom, false);
+                }
                 break;
         }
 
+        if (!canSwitchRoom)
+            return;
+        
         // 2. Play Conversation and wait for it to finish (do rest in callback)
         conversationManager.playConversation(
             selectedObject.name,
