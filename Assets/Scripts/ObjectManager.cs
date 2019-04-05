@@ -86,7 +86,10 @@ public class ObjectManager : MonoBehaviour
     {
         foreach (var item in optionProperties.variablesToSet)
         {
-            variables.Add(item);
+            if (!variables.Contains(item))
+            {
+                variables.Add(item);
+            }
         }
     }
 

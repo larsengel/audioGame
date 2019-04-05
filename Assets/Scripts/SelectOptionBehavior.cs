@@ -64,7 +64,7 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
                 {
                     audioClips = new AudioClips[0];
                 }
-            } else if (objectManager.roomsVisited.Contains(selectedObject.name) && properties.clipsSecondVisit != null) {
+            } else if (objectManager.roomsVisited.Contains(selectedObject.name) && properties.clipsSecondVisit.Length > 0) {
                 audioClips = properties.clipsSecondVisit;
             } else {
                 audioClips = properties.audioClips;
