@@ -12,7 +12,6 @@ public class ObjectManager : MonoBehaviour
     private void Start()
     {
         musicBehavior = GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>();
-        musicBehavior.PlaySound(currentObject.GetComponent<OptionProperties>().music);
         transitionManager = GetComponent<TransitionManager>();
         checkConditions();
         
@@ -21,9 +20,23 @@ public class ObjectManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        GetComponent<TextMesh>().text = "Current: " + currentObject.name;
+        GetComponent<TextMesh>().text = "Current: " + (currentObject ? currentObject.name : "");
     }
 
+    public void StartGame(GameObject startRoom)
+    {
+        var scrollBehavior = GetComponent<ScrollBehavior>();
+        scrollBehavior.holding = false;
+        scrollBehavior.itemNumber = 0;
+        GetComponent<ObjectManager>().currentObject = startRoom;
+        OptionProperties optionProperties = startRoom.GetComponent<OptionProperties>();
+        if (optionProperties.ambienceSound)
+        {
+            optionProperties.ambienceSound.GetComponent<AmbienceSoundBehavior>().StartAmbience();
+        }
+        musicBehavior.PlaySound(optionProperties.music);
+    }
+    
     public void switchObject(GameObject newObject, bool goingBack)
     {
         var oldObject = GetComponent<ObjectManager>().currentObject;
