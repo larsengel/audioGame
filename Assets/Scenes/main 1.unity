@@ -1432,6 +1432,12 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 209813340}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &235544489 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+    type: 3}
+  m_PrefabInstance: {fileID: 1361260279}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &238283239
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7635,6 +7641,90 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1352509279}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1361260279
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1965590570}
+    m_Modifications:
+    - target: {fileID: 1279805993146970403, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_Name
+      value: SoundScrollIndication
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8151465449183714611, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7060322043356108830, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 33dad170729e64318a685c663efda788, type: 3}
+    - target: {fileID: 7060322043356108830, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: BypassReverbZones
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7060322043356108830, guid: f4d2b13581baf439e9b51d7370ef7bc3,
+        type: 3}
+      propertyPath: m_Volume
+      value: 0.09
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f4d2b13581baf439e9b51d7370ef7bc3, type: 3}
 --- !u!1 &1363959339 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e,
@@ -10700,7 +10790,7 @@ PrefabInstance:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: isActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
@@ -11131,6 +11221,7 @@ Transform:
   - {fileID: 812581088}
   - {fileID: 850401601}
   - {fileID: 1364911822}
+  - {fileID: 235544489}
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

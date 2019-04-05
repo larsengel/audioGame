@@ -13,8 +13,11 @@ public class SoundOptionBehavior : MonoBehaviour {
         source = GetComponent<AudioSource>();
     }
 
-    public void PlaySound(AudioClip sound) {
-        source.clip = sound;
+    public void PlaySound(AudioClip sound = null) {
+        if (sound)
+        {
+            source.clip = sound;
+        }
         source.Play();
     }
 
@@ -44,11 +47,16 @@ public class SoundOptionBehavior : MonoBehaviour {
             //4.Wait for it to finish playing
             while (audioSource.isPlaying) {
                 if (skipSound) {
-                    skipSound = false;
                     audioSource.Stop();
                     break;
                 }
                 yield return null;
+            }
+
+            if (skipSound)
+            {
+                skipSound = false;
+                break;
             }
 
             //5. Go back to #2 and play the next audio in the adClips array

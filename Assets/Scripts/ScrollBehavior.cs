@@ -50,6 +50,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                     parent = optionProperties.parent.GetComponent<OptionProperties>().parent;
                 }
                 objectManager.switchObject(parent, true);
+                scrollIndicationSource.PlaySound();
             }
             else
             {
@@ -62,7 +63,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                     (int i) =>
                     {
                         conversationManager.isInConversation = false;
-
+                        scrollIndicationSource.PlaySound();
                     });
             }
         }
