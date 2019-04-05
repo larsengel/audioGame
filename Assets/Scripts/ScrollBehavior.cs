@@ -36,16 +36,35 @@ public class ScrollBehavior : AbstractSwipeBehavior {
         }
 
 
-        if (direction == SwipeDirection.Left && optionProperties.parent && optionProperties.canLeaveRoom) {
-            GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
-            GameObject parent = optionProperties.parent;
-            if (optionProperties.isConditional)
-            {
-                parent = optionProperties.parent.GetComponent<OptionProperties>().parent;
-            }
-            objectManager.switchObject(parent, true);
-           
+        if (direction == SwipeDirection.Left && optionProperties.parent) {
             MMVibrationManager.Haptic (HapticTypes.HeavyImpact);
+            var canLeaveRoom = new ConditionsEvaluator().evaluateConditions(objectManager.variables,
+                optionProperties.leaveRoomConditions.necessaryVariablesToLeave);
+            if (canLeaveRoom)
+            {
+                Debug.Log("Leave Room!");
+                GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
+                GameObject parent = optionProperties.parent;
+                if (optionProperties.isConditional)
+                {
+                    parent = optionProperties.parent.GetComponent<OptionProperties>().parent;
+                }
+                objectManager.switchObject(parent, true);
+            }
+            else
+            {
+                Debug.Log("Leave Room Conditions not fulfilled...");
+                conversationManager.playConversation(
+                    optionProperties.name,
+                    null,
+                    null,
+                    optionProperties.leaveRoomConditions.conversation, 
+                    (int i) =>
+                    {
+                        conversationManager.isInConversation = false;
+
+                    });
+            }
         }
     }
 

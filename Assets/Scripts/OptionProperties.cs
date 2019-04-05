@@ -29,6 +29,8 @@ public class OptionProperties : MonoBehaviour {
 
     public GameObject parent;
     public GameObject[] children;
+    public LeaveRoomCondition leaveRoomConditions;
+    
     // Set this for OptionTypesEnum.SwitchRoom to directly switch a room
     public GameObject newRoom;
     public GameObject[] optionsToActivate;
@@ -42,4 +44,12 @@ public class OptionProperties : MonoBehaviour {
 public struct Conditionals {
     public GameObject child;
     public List<Variables> necessaryVariables;
+}
+
+[System.Serializable]
+public struct LeaveRoomCondition
+{
+    public List<Variables> necessaryVariablesToLeave;
+    public GameObject conversation;
+
 }

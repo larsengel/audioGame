@@ -50,6 +50,7 @@ public class OptionPropertiesEditor : Editor
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("leaveRoomConditions"), new GUIContent("Switch Room Conditions"), true);
             }
             else
             {
@@ -78,10 +79,13 @@ public class OptionPropertiesEditor : Editor
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("leaveRoomConditions"), true);
         EditorGUILayout.LabelField("");
         EditorGUILayout.LabelField("------------ Room Hierarchy ------------");
         EditorGUILayout.PropertyField(serializedObject.FindProperty("parent"), true);
-        EditorGUILayout.PropertyField(serializedObject.FindProperty("children"), true);    }
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("children"), true);
+       
+    }
 
     private void ObjectGUI(OptionProperties option)
     {
