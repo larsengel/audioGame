@@ -14,5 +14,8 @@
     talkedToBarfrau,
     investigatedShelve,
     redShirt,
-    blueShirt
+    blueShirt,
+    readBook,
+    margalsRoom_readLetter,
+    margalsRoom_readBook
 };
