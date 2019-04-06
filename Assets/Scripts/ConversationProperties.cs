@@ -1,12 +1,13 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class ConversationProperties : MonoBehaviour
 {
 
 	public ConversationTypesEnum type;
 	
-    public AudioClips[] audioClips;
+	[FormerlySerializedAs("audioClips")] public AudioClips[] clipsFirstVisit;
 
 	public AudioClips[] clipsSecondVisit;
 

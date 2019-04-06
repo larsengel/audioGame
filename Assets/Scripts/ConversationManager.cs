@@ -48,7 +48,7 @@ public class ConversationManager : MonoBehaviour {
             } else if (objectManager.roomsVisited.Contains(objectName) && properties.clipsSecondVisit.Length > 0) {
                 audioClips = properties.clipsSecondVisit;
             } else {
-                audioClips = properties.audioClips;
+                audioClips = properties.clipsFirstVisit;
             }
         } else if (singleConversation) {
             var clip = new AudioClips();
