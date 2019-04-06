@@ -75,6 +75,7 @@ public class ConversationManager : MonoBehaviour {
     public void playTriggeredConversations(Action<int> callBack)
     {
         var allConversations = FindObjectsOfType<ConversationProperties>();
+        AudioClips[] audioClips = null;
         foreach (var t in allConversations)
         {
             if (t.type == ConversationTypesEnum.Triggered && !t.triggeredConversation.getPlayed())
@@ -82,11 +83,16 @@ public class ConversationManager : MonoBehaviour {
                 var valid = new ConditionsEvaluator().evaluateConditions(objectManager.variables, t.triggeredConversation.variableTriggers);
                 if (valid)
                 {
-                    isInConversation = true;
-                    StartCoroutine(conversationSource.PlayAudioSequentially(t.triggeredConversation.clips, conversationSource.GetComponent<AudioSource>(), callBack));
+                    audioClips = t.triggeredConversation.clips;
                     t.triggeredConversation.setPlayed();
+                    break;
                 }
             }
         }
+        if (audioClips == null)
+            audioClips = new AudioClips[0];
+        isInConversation = true;
+        StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, conversationSource.GetComponent<AudioSource>(), callBack));
+
     }
 }

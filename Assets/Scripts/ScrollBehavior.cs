@@ -17,7 +17,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
 
                 AudioClip sound = optionProperties.children[itemNumber].GetComponent<OptionProperties>().readOption;
                 GameObject.Find("SoundReadOption").GetComponent<SoundOptionBehavior>().PlaySound(sound);
-            } else if (direction == SwipeDirection.Down && itemNumber < optionProperties.children.Length) {
+            } else if (direction == SwipeDirection.Down && itemNumber < optionProperties.children.Length || itemNumber == -1) {
                 itemNumber++;
                 if (itemNumber == optionProperties.children.Length) {
                     itemNumber = 0;

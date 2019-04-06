@@ -27,7 +27,7 @@ public class ObjectManager : MonoBehaviour
     {
         var scrollBehavior = GetComponent<ScrollBehavior>();
         scrollBehavior.holding = false;
-        scrollBehavior.itemNumber = 0;
+        scrollBehavior.itemNumber = -1;
         GetComponent<ObjectManager>().currentObject = startRoom;
         OptionProperties optionProperties = startRoom.GetComponent<OptionProperties>();
         if (optionProperties.ambienceSound)
@@ -42,7 +42,7 @@ public class ObjectManager : MonoBehaviour
         var oldObject = GetComponent<ObjectManager>().currentObject;
         var scrollBehavior = GetComponent<ScrollBehavior>();
         scrollBehavior.holding = false;
-        scrollBehavior.itemNumber = 0;
+        scrollBehavior.itemNumber = -1;
 
         var oldRoomOptionProperties = oldObject.GetComponent<OptionProperties>();
         var newRoomOptionProperties = newObject.GetComponent<OptionProperties>();
