@@ -1,4 +1,5 @@
-﻿using UnityEditor;
+﻿/*
+using UnityEditor;
 
 [CustomEditor(typeof(ConversationProperties))]
 public class ConversationPropertiesEditor : Editor
@@ -31,3 +32,4 @@ public class ConversationPropertiesEditor : Editor
         serializedObject.ApplyModifiedProperties();
     }
 }
+*/
