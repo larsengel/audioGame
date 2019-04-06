@@ -12,5 +12,7 @@
     helpMargalPaid,
     heardRumors,
     talkedToBarfrau,
-    investigatedShelve
+    investigatedShelve,
+    redShirt,
+    blueShirt
 };
