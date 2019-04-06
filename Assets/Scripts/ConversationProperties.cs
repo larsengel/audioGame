@@ -1,12 +1,18 @@
-﻿using UnityEngine;
+﻿using System.Collections.Generic;
+using UnityEngine;
 
-public class ConversationProperties : MonoBehaviour {
+public class ConversationProperties : MonoBehaviour
+{
 
+	public ConversationTypesEnum type;
+	
     public AudioClips[] audioClips;
 
 	public AudioClips[] clipsSecondVisit;
 
 	public ConditionalConversation[] conditionalConversations;
+
+	public TriggeredConversation triggeredConversation;
 
 }
 
@@ -22,4 +28,28 @@ public class ConditionalConversation
 {
 	public AudioClips[] clips;
 	public Variables[] necessaryVariables;
+}
+
+[System.Serializable]
+public class TriggeredConversation
+{
+	public AudioClips[] clips;
+	public List<Variables> variableTriggers;
+	private bool played;
+
+	public bool getPlayed()
+	{
+		return played;
+	}
+
+	public void setPlayed()
+	{
+		played = true;
+	}
+}
+
+public enum ConversationTypesEnum{
+	Standard,
+	Conditional,
+	Triggered
 }

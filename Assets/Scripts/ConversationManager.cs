@@ -71,4 +71,22 @@ public class ConversationManager : MonoBehaviour {
             objectManager.roomsVisited.Add(objectName);
         }
     }
+
+    public void playTriggeredConversations(Action<int> callBack)
+    {
+        var allConversations = FindObjectsOfType<ConversationProperties>();
+        foreach (var t in allConversations)
+        {
+            if (t.type == ConversationTypesEnum.Triggered && !t.triggeredConversation.getPlayed())
+            {
+                var valid = new ConditionsEvaluator().evaluateConditions(objectManager.variables, t.triggeredConversation.variableTriggers);
+                if (valid)
+                {
+                    isInConversation = true;
+                    StartCoroutine(conversationSource.PlayAudioSequentially(t.triggeredConversation.clips, conversationSource.GetComponent<AudioSource>(), callBack));
+                    t.triggeredConversation.setPlayed();
+                }
+            }
+        }
+    }
 }

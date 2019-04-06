@@ -57,12 +57,17 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
                 objectManager.activateOrDeactivateOptions(optionProperties);
                 objectManager.setVariables(optionProperties);
                 objectManager.checkConditions();
-                scrollIndicationSource.PlaySound();
-                var activeChildren = objectManager.currentObject.GetComponent<OptionProperties>().children.Sum(child => child.GetComponent<OptionProperties>().isActive ? 1 : 0);
-    
-                if (activeChildren != 0) return;
-                var parent = objectManager.currentObject.GetComponent<OptionProperties>().parent;
-                objectManager.switchObject(parent, false);
+                
+                conversationManager.playTriggeredConversations(
+                    (int j) =>
+                    {
+                        conversationManager.isInConversation = false;
+                        scrollIndicationSource.PlaySound();
+                        var activeChildren = objectManager.currentObject.GetComponent<OptionProperties>().children.Sum(child => child.GetComponent<OptionProperties>().isActive ? 1 : 0);
+                        if (activeChildren != 0) return;
+                        var parent = objectManager.currentObject.GetComponent<OptionProperties>().parent;
+                        objectManager.switchObject(parent, false);
+                    });
                 
             });
     }
