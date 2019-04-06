@@ -105,6 +105,17 @@ public class ObjectManager : MonoBehaviour
             }
         }
     }
+    
+    public void unsetVariables(OptionProperties optionProperties)
+    {
+        foreach (var item in optionProperties.variablesToUnset)
+        {
+            if (variables.Contains(item))
+            {
+                variables.Remove(item);
+            }
+        }
+    }
 
     public void checkConditions()
     {

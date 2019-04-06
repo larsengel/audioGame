@@ -50,6 +50,7 @@ public class OptionPropertiesEditor : Editor
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToUnset"), true);
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("leaveRoomConditions"), new GUIContent("Switch Room Conditions"), true);
             }
             else
@@ -79,6 +80,7 @@ public class OptionPropertiesEditor : Editor
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToUnset"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("leaveRoomConditions"), true);
         EditorGUILayout.LabelField("");
         EditorGUILayout.LabelField("------------ Room Hierarchy ------------");
@@ -101,6 +103,7 @@ public class OptionPropertiesEditor : Editor
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToActivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("optionsToDeactivate"), true);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToSet"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("variablesToUnset"), true);
 
     }
 

@@ -36,6 +36,7 @@ public class OptionProperties : MonoBehaviour {
     public GameObject[] optionsToActivate;
     public GameObject[] optionsToDeactivate;
     public List<Variables> variablesToSet;
+    public List<Variables> variablesToUnset;
 
     public Conditionals[] conditionalChilds;
 }
