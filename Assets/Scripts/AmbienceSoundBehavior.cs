@@ -18,6 +18,7 @@ public class AmbienceSoundBehavior : MonoBehaviour
             AudioSource source = gameObj.GetComponent<AudioSource>();
             source.clip = ambienceSound.clip;
             source.volume = ambienceSound.volume;
+            source.panStereo = ambienceSound.stereoPan;
             audioSources.Add(gameObj);
             StartCoroutine(PlaySound(ambienceSound.intervalSeconds, source, ambienceSound.waitBeforeSound, ambienceSound.loop));
 
@@ -56,4 +57,6 @@ public class AmbienceSound
     public float intervalSeconds;
     [Range(0.1f, 1f)]
     public float volume = 1f;
+    [Range(-1,1)] 
+    public float stereoPan;
 }
