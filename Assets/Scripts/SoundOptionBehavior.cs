@@ -40,6 +40,7 @@ public class SoundOptionBehavior : MonoBehaviour {
             //2.Assign current AudioClip to audiosource
             audioSource.clip = clips[i].clip;
             audioSource.volume = clips[i].volume;
+            audioSource.panStereo = clips[i].stereoPan;
 
             //3.Play Audio
             audioSource.Play();

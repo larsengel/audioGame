@@ -22,6 +22,8 @@ public class AudioClips {
     public AudioClip clip;
     [Range(0.1f, 1f)]
     public float volume = 1f;
+    [Range(-1,1)] 
+    public float stereoPan;
 }
 
 [System.Serializable]
