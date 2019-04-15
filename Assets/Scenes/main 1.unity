@@ -3516,6 +3516,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
+      propertyPath: leaveRoomConditions.necessaryVariablesToLeave.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 3}
       propertyPath: children.Array.data[0]
       value: 
       objectReference: {fileID: 469701385}
@@ -3573,6 +3578,11 @@ PrefabInstance:
         type: 3}
       propertyPath: musicVolume
       value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 3}
+      propertyPath: leaveRoomConditions.necessaryVariablesToLeave.Array.data[0]
+      value: 18
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
@@ -13492,6 +13502,7 @@ MonoBehaviour:
   currentObject: {fileID: 0}
   variables: 
   roomsVisited: []
+  canSelect: 0
 --- !u!114 &1965590574
 MonoBehaviour:
   m_ObjectHideFlags: 0

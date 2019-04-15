@@ -17,5 +17,6 @@
     blueShirt,
     readBook,
     margalsRoom_readLetter,
-    margalsRoom_readBook
+    margalsRoom_readBook,
+    neverLeaveRoom
 };
