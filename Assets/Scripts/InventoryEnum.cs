@@ -18,5 +18,7 @@
     readBook,
     margalsRoom_readLetter,
     margalsRoom_readBook,
-    neverLeaveRoom
+    neverLeaveRoom,
+    hasFamilyRing,
+    investigatedLeftHand
 };
