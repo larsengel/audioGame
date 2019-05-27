@@ -6,6 +6,8 @@ public class ConversationProperties : MonoBehaviour
 {
 
 	public ConversationTypesEnum type;
+
+	public bool skippable;
 	
 	[FormerlySerializedAs("audioClips")] public AudioClips[] clipsFirstVisit;
 

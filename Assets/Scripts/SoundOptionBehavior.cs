@@ -49,15 +49,10 @@ public class SoundOptionBehavior : MonoBehaviour {
             while (audioSource.isPlaying) {
                 if (skipSound) {
                     audioSource.Stop();
+                    skipSound = false;
                     break;
                 }
                 yield return null;
-            }
-
-            if (skipSound)
-            {
-                skipSound = false;
-                break;
             }
 
             //5. Go back to #2 and play the next audio in the adClips array

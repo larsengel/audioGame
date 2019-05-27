@@ -4,6 +4,8 @@ using UnityEngine;
 public class ConversationManager : MonoBehaviour {
 
     public bool isInConversation;
+
+    public bool isCurrentConversationSkippable;
     
     private ObjectManager objectManager;
     private SoundOptionBehavior conversationSource;
@@ -50,6 +52,9 @@ public class ConversationManager : MonoBehaviour {
             } else {
                 audioClips = properties.clipsFirstVisit;
             }
+
+            isCurrentConversationSkippable = properties.skippable;
+
         } else if (singleConversation) {
             var clip = new AudioClips();
             if (objectManager.roomsVisited.Contains(objectName) && singleConversationSecondVisit != null)
@@ -61,6 +66,8 @@ public class ConversationManager : MonoBehaviour {
                 clip.clip = singleConversation;
             }
             audioClips = new[] { clip };
+
+            isCurrentConversationSkippable = false;
 
         } else {
             audioClips = new AudioClips[0];
