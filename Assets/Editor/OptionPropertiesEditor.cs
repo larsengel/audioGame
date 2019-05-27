@@ -65,7 +65,8 @@ public class OptionPropertiesEditor : Editor
     {
         EditorGUILayout.LabelField("");
         EditorGUILayout.LabelField("------------ Audio Settings ------------");
-        EditorGUILayout.PropertyField(serializedObject.FindProperty("readOption"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("readOption"), new GUIContent("Read Option"), true);
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("readCurrentOption"), new GUIContent("Read Location"),  true);
     }
 
     private void RoomGUI(OptionProperties option)

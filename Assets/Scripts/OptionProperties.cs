@@ -16,6 +16,7 @@ public class OptionProperties : MonoBehaviour {
 
 
     public AudioClip readOption;
+    public AudioClip readCurrentOption;
     public AudioClip music;
     [Range(0.01f, 1f)]
     public float musicVolume = SoundOptionBehavior.MAX_VOLUME;
