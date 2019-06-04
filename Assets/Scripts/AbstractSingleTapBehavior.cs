@@ -2,17 +2,22 @@
 
 public abstract class AbstractSingleTapBehavior : BaseSwipeBehavior {
 
-    private const float TimeToTap = 0.1f;
+    private const float MinDistanceForScroll = 50f;
+
+    private const float TimeToTap = 0.4f;
 
     private float _timer;
 
     // Update is called once per frame
     private void Update () {
-        if (Input.GetMouseButtonDown(0) && !conversationManager.isInConversation && objectManager.canSelect) {
+        if (Input.GetMouseButtonDown(0) && !conversationManager.isInConversation) {
+            fingerUpPosition = Input.mousePosition;
+            fingerDownPosition = Input.mousePosition;
             _timer = Time.time;
         }
-        if (Input.GetMouseButtonUp(0) && !conversationManager.isInConversation && objectManager.canSelect) {
-            if (Time.time - _timer < TimeToTap)
+        if (Input.GetMouseButtonUp(0) && !conversationManager.isInConversation) {
+            fingerUpPosition = Input.mousePosition;
+            if (Time.time - _timer < TimeToTap && !ScrollDistanceCheckMet(MinDistanceForScroll))
             {
                 Execute();
             }
