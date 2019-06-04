@@ -9,12 +9,14 @@ public class BaseSwipeBehavior : MonoBehaviour  {
     protected ConversationManager conversationManager;
     protected SoundOptionBehavior conversationSource;
     protected SoundOptionBehavior scrollIndicationSource;
+    protected ReadLocationBehavior readLocationBehavior;
 
     protected void Awake() {
         objectManager = GetComponent<ObjectManager>();
         conversationManager = GetComponent<ConversationManager>();
         conversationSource = GameObject.Find("SoundConversations").GetComponent<SoundOptionBehavior>();
         scrollIndicationSource = GameObject.Find("SoundScrollIndication").GetComponent<SoundOptionBehavior>();
+        readLocationBehavior = GetComponent<ReadLocationBehavior>();
     }
 
     protected bool IsVerticalSwipe() {

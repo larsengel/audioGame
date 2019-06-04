@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class SelectOptionBehavior : AbstractDoubleTapBehavior {
     protected override void Execute() {
+        readLocationBehavior.ResetTap();
         var oldObject = objectManager.currentObject;
         var children = oldObject.GetComponent<OptionProperties>().children;
         var scrollBehavior = GetComponent<ScrollBehavior>();

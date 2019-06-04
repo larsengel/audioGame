@@ -36,7 +36,8 @@ public class OptionPropertiesEditor : Editor
             {
                 ReadOptionGUI();
                 ConversationGUI(option);
-                EditorGUILayout.PropertyField(serializedObject.FindProperty("roomTransition"), true);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("leaveRoomSound"), true);
+                //EditorGUILayout.PropertyField(serializedObject.FindProperty("roomTransition"), true);
                 EditorGUILayout.LabelField("");
                 EditorGUILayout.LabelField("------------ Switch Room ------------");
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("newRoom"), true);
@@ -118,13 +119,14 @@ public class OptionPropertiesEditor : Editor
             {
                 EditorGUILayout.PropertyField(serializedObject.FindProperty("musicVolume"), true);
             }
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("roomTransition"), true);
+            //EditorGUILayout.PropertyField(serializedObject.FindProperty("roomTransition"), true);
         }
         EditorGUILayout.PropertyField(serializedObject.FindProperty("keepParentAmbience"), true);
         if (!option.keepParentAmbience)
         {
             EditorGUILayout.PropertyField(serializedObject.FindProperty("ambienceSound"), true);
         }
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("leaveRoomSound"), true);
     }
 
     private void ConversationGUI(OptionProperties option)

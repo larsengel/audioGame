@@ -42,15 +42,24 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                 optionProperties.leaveRoomConditions.necessaryVariablesToLeave);
             if (canLeaveRoom)
             {
-                Debug.Log("Leave Room!");
-                GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
-                GameObject parent = optionProperties.parent;
-                if (optionProperties.isConditional)
-                {
-                    parent = optionProperties.parent.GetComponent<OptionProperties>().parent;
-                }
-                objectManager.switchObject(parent, true);
-                scrollIndicationSource.PlaySound();
+                conversationManager.playConversation(
+                    optionProperties.name,
+                    optionProperties.leaveRoomSound,
+                    null,
+                    null, 
+                    (int i) =>
+                    {
+                        conversationManager.isInConversation = false;
+                        Debug.Log("Leave Room!");
+                        GameObject.Find("__Debug_Object").GetComponent<TextMesh>().text = "";
+                        GameObject parent = optionProperties.parent;
+                        if (optionProperties.isConditional)
+                        {
+                            parent = optionProperties.parent.GetComponent<OptionProperties>().parent;
+                        }
+                        objectManager.switchObject(parent, true);
+                        scrollIndicationSource.PlaySound();
+                    });
             }
             else
             {
