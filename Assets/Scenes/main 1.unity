@@ -11339,6 +11339,11 @@ PrefabInstance:
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[1].necessaryVariables.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[0].necessaryVariables.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
@@ -11420,16 +11425,21 @@ PrefabInstance:
         type: 3}
       propertyPath: conditionalConversations.Array.data[0].clips.Array.data[1].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 9a6662009a43c0e43a20c77d80519c47, type: 3}
+      objectReference: {fileID: 8300000, guid: 97f20e3e61c6c6a48896de94e8c04e3f, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[1].clips.Array.data[1].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 97f20e3e61c6c6a48896de94e8c04e3f, type: 3}
+      objectReference: {fileID: 8300000, guid: 9a6662009a43c0e43a20c77d80519c47, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: type
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: conditionalConversations.Array.data[0].necessaryVariables.Array.data[0]
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
       propertyPath: m_LocalPosition.x
