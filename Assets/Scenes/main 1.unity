@@ -2664,7 +2664,7 @@ PrefabInstance:
         type: 3}
       propertyPath: clipsFirstVisit.Array.data[0].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 4e6ab95c070ecef41a87cb037b97e90f, type: 3}
+      objectReference: {fileID: 8300000, guid: 3506bd05051a742b4b36e8b7c1b31755, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: skippable
@@ -13307,6 +13307,12 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 1383756544}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1399363286 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e,
+    type: 3}
+  m_PrefabInstance: {fileID: 1491724095}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1408711244
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14562,7 +14568,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1638093480392268, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
       propertyPath: m_Name
-      value: soundEnterMargalsHaus
+      value: soundEnterMargalsHaus_v046
       objectReference: {fileID: 0}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
@@ -14572,12 +14578,12 @@ PrefabInstance:
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[0].necessaryVariables.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
@@ -16575,7 +16581,7 @@ PrefabInstance:
         type: 3}
       propertyPath: singleConversation
       value: 
-      objectReference: {fileID: 8300000, guid: 82dc8e247a8ad4042934033df324be5c, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: isActive
@@ -16606,6 +16612,11 @@ PrefabInstance:
       propertyPath: readCurrentOption
       value: 
       objectReference: {fileID: 8300000, guid: 7851dc9a3f9f6d146ab8fda941591955, type: 3}
+    - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
+        type: 3}
+      propertyPath: conversationObject
+      value: 
+      objectReference: {fileID: 1399363286}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
 --- !u!1001 &1702094707
