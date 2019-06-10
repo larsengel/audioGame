@@ -89,6 +89,10 @@ public class ConversationManager : MonoBehaviour {
                 {
                     audioClips = t.triggeredConversation.clips;
                     t.triggeredConversation.setPlayed();
+                    objectManager.activateOrDeactivateOptions(t.triggeredConversation.optionsToActivate, t.triggeredConversation.optionsToDeactivate);
+                    objectManager.setVariables(t.triggeredConversation.variablesToSet);
+                    objectManager.unsetVariables(t.triggeredConversation.variablesToUnset);
+                    objectManager.checkConditions();
                     break;
                 }
             }

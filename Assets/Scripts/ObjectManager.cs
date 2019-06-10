@@ -72,9 +72,9 @@ public class ObjectManager : MonoBehaviour
         GetComponent<ObjectManager>().currentObject = newObject;
     }
 
-    public void activateOrDeactivateOptions(OptionProperties optionProperties)
+    public void activateOrDeactivateOptions(IEnumerable<GameObject> optionsToActivate, IEnumerable<GameObject> optionsToDeactivate)
     {
-        foreach (var option in optionProperties.optionsToActivate)
+        foreach (var option in optionsToActivate)
         {
             option.GetComponent<OptionProperties>().isActive = true;
             if (option.GetComponent<OptionProperties>().type != OptionTypesEnum.Conditional) continue;
@@ -84,7 +84,7 @@ public class ObjectManager : MonoBehaviour
             }
         }
 
-        foreach (var option in optionProperties.optionsToDeactivate)
+        foreach (var option in optionsToDeactivate)
         {
             option.GetComponent<OptionProperties>().isActive = false;
             if (option.GetComponent<OptionProperties>().type != OptionTypesEnum.Conditional) continue;
@@ -95,9 +95,9 @@ public class ObjectManager : MonoBehaviour
         }
     }
 
-    public void setVariables(OptionProperties optionProperties)
+    public void setVariables(IEnumerable<Variables> variablesToSet)
     {
-        foreach (var item in optionProperties.variablesToSet)
+        foreach (var item in variablesToSet)
         {
             if (!variables.Contains(item))
             {
@@ -106,9 +106,9 @@ public class ObjectManager : MonoBehaviour
         }
     }
     
-    public void unsetVariables(OptionProperties optionProperties)
+    public void unsetVariables(IEnumerable<Variables> variablesToUnset)
     {
-        foreach (var item in optionProperties.variablesToUnset)
+        foreach (var item in variablesToUnset)
         {
             if (variables.Contains(item))
             {

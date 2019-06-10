@@ -61,9 +61,9 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
                 conversationManager.isInConversation = false;
             
                 // 3. Do action or switch room
-                objectManager.activateOrDeactivateOptions(optionProperties);
-                objectManager.setVariables(optionProperties);
-                objectManager.unsetVariables(optionProperties);
+                objectManager.activateOrDeactivateOptions(optionProperties.optionsToActivate, optionProperties.optionsToDeactivate);
+                objectManager.setVariables(optionProperties.variablesToSet);
+                objectManager.unsetVariables(optionProperties.variablesToUnset);
                 objectManager.checkConditions();
                 
                 conversationManager.playTriggeredConversations(

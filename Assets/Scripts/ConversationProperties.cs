@@ -41,6 +41,11 @@ public class TriggeredConversation
 	public AudioClips[] clips;
 	public List<Variables> variableTriggers;
 	private bool played;
+	
+	public GameObject[] optionsToActivate;
+	public GameObject[] optionsToDeactivate;
+	public List<Variables> variablesToSet;
+	public List<Variables> variablesToUnset;
 
 	public bool getPlayed()
 	{
