@@ -133,6 +133,7 @@ public class OptionPropertiesEditor : Editor
     {
         if (option.conversationObject == null)
         {
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("isConversationSkippable"), true);
             EditorGUILayout.PropertyField(serializedObject.FindProperty("singleConversation"), true);
             EditorGUILayout.PropertyField(serializedObject.FindProperty("singleConversationSecondVisit"), true);
         }

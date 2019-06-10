@@ -47,6 +47,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                     optionProperties.leaveRoomSound,
                     null,
                     null, 
+                    false,
                     (int i) =>
                     {
                         conversationManager.isInConversation = false;
@@ -69,6 +70,7 @@ public class ScrollBehavior : AbstractSwipeBehavior {
                     null,
                     null,
                     optionProperties.leaveRoomConditions.conversation, 
+                    optionProperties.leaveRoomConditions.conversation.GetComponent<ConversationProperties>().skippable,
                     (int i) =>
                     {
                         conversationManager.isInConversation = false;

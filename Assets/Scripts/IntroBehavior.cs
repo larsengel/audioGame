@@ -8,12 +8,13 @@ public class IntroBehavior : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        ConversationManager conversationManager = GetComponent<ConversationManager>();
+        var conversationManager = GetComponent<ConversationManager>();
         conversationManager.playConversation(
             name,
             null,
             null,
             intro,
+            intro.GetComponent<ConversationProperties>().skippable,
             (int i) =>
             {
                 conversationManager.isInConversation = false;

@@ -19,6 +19,7 @@ public class ConversationManager : MonoBehaviour {
         AudioClip singleConversation,
         AudioClip singleConversationSecondVisit,
         GameObject conversationObject,
+        bool skippable,
         Action<int> callBack) {
         AudioClips[] audioClips = null;
         if (conversationObject) {
@@ -52,9 +53,6 @@ public class ConversationManager : MonoBehaviour {
             } else {
                 audioClips = properties.clipsFirstVisit;
             }
-
-            isCurrentConversationSkippable = properties.skippable;
-
         } else if (singleConversation) {
             var clip = new AudioClips();
             if (objectManager.roomsVisited.Contains(objectName) && singleConversationSecondVisit != null)
@@ -66,12 +64,11 @@ public class ConversationManager : MonoBehaviour {
                 clip.clip = singleConversation;
             }
             audioClips = new[] { clip };
-
-            isCurrentConversationSkippable = false;
-
         } else {
             audioClips = new AudioClips[0];
         }
+
+        isCurrentConversationSkippable = skippable;
         isInConversation = true;
         StartCoroutine(conversationSource.PlayAudioSequentially(audioClips, conversationSource.GetComponent<AudioSource>(), callBack));
         if (!objectManager.roomsVisited.Contains(objectName)) {

@@ -9,6 +9,7 @@ public class ReadLocationBehavior : AbstractSingleTapBehavior {
             optionProperties.readCurrentOption,
             null,
             null, 
+            false,
             (int i) =>
             {
                 conversationManager.isInConversation = false;

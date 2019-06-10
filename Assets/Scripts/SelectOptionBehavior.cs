@@ -30,6 +30,7 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
                         null,
                         null,
                         optionProperties.leaveRoomConditions.conversation, 
+                        optionProperties.leaveRoomConditions.conversation.GetComponent<ConversationProperties>().skippable,
                         (int i) =>
                         {
                             conversationManager.isInConversation = false;
@@ -44,6 +45,10 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
 
         if (!canSwitchRoom)
             return;
+
+        var skippable = optionProperties.conversationObject != null
+            ? optionProperties.conversationObject.GetComponent<ConversationProperties>().skippable
+            : optionProperties.isConversationSkippable;
         
         // 2. Play Conversation and wait for it to finish (do rest in callback)
         conversationManager.playConversation(
@@ -51,6 +56,7 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
             optionProperties.singleConversation,
             optionProperties.singleConversationSecondVisit,
             optionProperties.conversationObject, 
+            skippable,
             (int i) => {
                 conversationManager.isInConversation = false;
             

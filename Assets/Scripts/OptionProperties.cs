@@ -24,6 +24,7 @@ public class OptionProperties : MonoBehaviour {
     public GameObject roomTransition;
     public AudioClip singleConversation;
     public AudioClip singleConversationSecondVisit;
+    public bool isConversationSkippable = true;
     public AudioClip leaveRoomSound;
     [FormerlySerializedAs("conversation")] public GameObject conversationObject;
     public bool keepParentMusic;
