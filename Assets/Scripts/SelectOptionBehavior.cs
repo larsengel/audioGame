@@ -10,6 +10,11 @@ public class SelectOptionBehavior : AbstractDoubleTapBehavior {
         var scrollBehavior = GetComponent<ScrollBehavior>();
         var selectedObject = children[scrollBehavior.itemNumber];
         var optionProperties = selectedObject.GetComponent<OptionProperties>();
+
+        if (!optionProperties.isActive)
+        {
+            return;
+        }
         
         MMVibrationManager.Haptic (HapticTypes.HeavyImpact);
 
