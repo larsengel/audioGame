@@ -18745,7 +18745,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   intro: {fileID: 677907660}
-  startRoom: {fileID: 88399471}
+  startRoom: {fileID: 460770991}
 --- !u!114 &1965590580
 MonoBehaviour:
   m_ObjectHideFlags: 0
