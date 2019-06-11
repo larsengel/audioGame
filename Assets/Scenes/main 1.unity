@@ -839,7 +839,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1779034276088088, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4795341209272302, guid: 0e582ba66df13c74d9f45199c9e0b5cc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4835,12 +4835,12 @@ PrefabInstance:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: variablesToSet.Array.data[0]
-      value: 8
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: variablesToSet.Array.data[1]
-      value: 9
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
@@ -6803,7 +6803,7 @@ PrefabInstance:
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
       propertyPath: variablesToSet.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 114705230754871498, guid: 0e582ba66df13c74d9f45199c9e0b5cc,
         type: 3}
@@ -18745,7 +18745,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   intro: {fileID: 677907660}
-  startRoom: {fileID: 460770991}
+  startRoom: {fileID: 88399471}
 --- !u!114 &1965590580
 MonoBehaviour:
   m_ObjectHideFlags: 0
