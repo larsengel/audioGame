@@ -11,6 +11,7 @@ public class ObjectManager : MonoBehaviour
 
     private void Start()
     {
+        Screen.sleepTimeout = SleepTimeout.NeverSleep;
         musicBehavior = GameObject.Find("SoundMusic").GetComponent<SoundOptionBehavior>();
         transitionManager = GetComponent<TransitionManager>();
         checkConditions();
