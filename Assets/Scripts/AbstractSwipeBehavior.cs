@@ -8,9 +8,6 @@ public abstract class AbstractSwipeBehavior : BaseSwipeBehavior {
 
     // Update is called once per frame
     private void Update() {
-            GameObject.Find("__Debug_Coordinates").GetComponent<TextMesh>().text = 
-                "Up: " + fingerUpPosition.x + ", " + fingerUpPosition.y + ", Down: " + fingerDownPosition.x + ", " + fingerDownPosition.y;
-
             if (Input.GetMouseButtonDown(0) && AllowedDuringConversation() == conversationManager.isInConversation) {
                 fingerUpPosition = Input.mousePosition;
                 fingerDownPosition = Input.mousePosition;
