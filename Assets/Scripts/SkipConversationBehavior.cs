@@ -4,7 +4,7 @@ using UnityEngine;
 public class SkipConversationBehavior : AbstractSwipeBehavior {
     protected override void SendScroll(SwipeDirection direction)
     {
-        if (conversationManager.isCurrentConversationSkippable && direction == SwipeDirection.Up)
+        if (conversationManager.isCurrentConversationSkippable && direction == SwipeDirection.Right)
         {
             holding = false;
             Debug.Log("Skip Conversation");
