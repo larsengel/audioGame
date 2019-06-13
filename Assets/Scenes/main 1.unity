@@ -769,7 +769,7 @@ TextMesh:
   m_GameObject: {fileID: 48836880}
   m_Text: Closet
   m_OffsetZ: 0
-  m_CharacterSize: 0.25
+  m_CharacterSize: 0
   m_LineSpacing: 1
   m_Anchor: 1
   m_Alignment: 1
@@ -18682,7 +18682,7 @@ TextMesh:
   m_GameObject: {fileID: 1950985066}
   m_Text: Toggle Text
   m_OffsetZ: 0
-  m_CharacterSize: 0.2
+  m_CharacterSize: 0
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 0
@@ -18787,7 +18787,7 @@ TextMesh:
   m_GameObject: {fileID: 1965590569}
   m_Text: 'Current Object:'
   m_OffsetZ: 0
-  m_CharacterSize: 0.2
+  m_CharacterSize: 0
   m_LineSpacing: 1
   m_Anchor: 0
   m_Alignment: 0
