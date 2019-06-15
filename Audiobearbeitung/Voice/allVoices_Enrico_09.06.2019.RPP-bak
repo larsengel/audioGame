@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "5.70/x64" 1560106527
+<REAPER_PROJECT 0.1 "5.70/x64" 1560107040
   RIPPLE 0
   GROUPOVERRIDE 0 1 0
   AUTOXFADE 1
@@ -28,7 +28,7 @@
   >
   <APPLYFX_CFG
   >
-  RENDER_FILE "C:\Projekte Aktuell\Audiogame\EXPORT\GESAMT"
+  RENDER_FILE "C:\Users\Enrico Schendel\Desktop\Renderfiles AudioGame 06.09.2019"
   RENDER_PATTERN $region
   RENDER_FMT 0 2 0
   RENDER_1X 0
