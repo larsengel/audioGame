@@ -20,5 +20,6 @@
     margalsRoom_readBook,
     neverLeaveRoom,
     hasFamilyRing,
-    investigatedLeftHand
+    investigatedLeftHand,
+    foundDeadMargal
 };
