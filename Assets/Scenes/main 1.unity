@@ -12097,7 +12097,7 @@ PrefabInstance:
         type: 3}
       propertyPath: conditionalConversations.Array.data[0].clips.Array.data[0].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 294f29e7a418c4e64be9bda13b10a2f5, type: 3}
+      objectReference: {fileID: 8300000, guid: 97f20e3e61c6c6a48896de94e8c04e3f, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[1].clips.Array.data[0].clip
@@ -12107,7 +12107,7 @@ PrefabInstance:
         type: 3}
       propertyPath: conditionalConversations.Array.data[0].clips.Array.data[1].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 97f20e3e61c6c6a48896de94e8c04e3f, type: 3}
+      objectReference: {fileID: 8300000, guid: 294f29e7a418c4e64be9bda13b10a2f5, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[1].clips.Array.data[1].clip
@@ -12276,12 +12276,12 @@ PrefabInstance:
         type: 3}
       propertyPath: conditionalConversations.Array.data[0].clips.Array.data[0].clip
       value: 
-      objectReference: {fileID: 8300000, guid: 294f29e7a418c4e64be9bda13b10a2f5, type: 3}
+      objectReference: {fileID: 8300000, guid: a5e748f7f14b27b41a840864ee0d2f4d, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[0].clips.Array.data[1].clip
       value: 
-      objectReference: {fileID: 8300000, guid: a5e748f7f14b27b41a840864ee0d2f4d, type: 3}
+      objectReference: {fileID: 8300000, guid: 294f29e7a418c4e64be9bda13b10a2f5, type: 3}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: conditionalConversations.Array.data[1].clips.Array.data[0].clip
