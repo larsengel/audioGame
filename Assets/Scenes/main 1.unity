@@ -13640,6 +13640,11 @@ PrefabInstance:
       propertyPath: triggeredConversation.variablesToSet.Array.data[0]
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
+        type: 3}
+      propertyPath: skippable
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4616162099840858, guid: 9506cf835a9e6894f903d5d7652d506e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
