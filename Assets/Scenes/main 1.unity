@@ -3127,7 +3127,7 @@ PrefabInstance:
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
       propertyPath: skippable
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 114257748108297294, guid: 9506cf835a9e6894f903d5d7652d506e,
         type: 3}
@@ -20001,7 +20001,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   intro: {fileID: 677907660}
-  startRoom: {fileID: 1611506641}
+  startRoom: {fileID: 460770991}
 --- !u!114 &1965590580
 MonoBehaviour:
   m_ObjectHideFlags: 0
