@@ -892,7 +892,7 @@ TextMesh:
   m_GameObject: {fileID: 48836880}
   m_Text: Closet
   m_OffsetZ: 0
-  m_CharacterSize: 0
+  m_CharacterSize: 0.2
   m_LineSpacing: 1
   m_Anchor: 1
   m_Alignment: 1
@@ -19754,12 +19754,12 @@ TextMesh:
   m_GameObject: {fileID: 1950985066}
   m_Text: Toggle Text
   m_OffsetZ: 0
-  m_CharacterSize: 0
+  m_CharacterSize: 0.2
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 0
   m_TabSize: 4
-  m_FontSize: 0
+  m_FontSize: 15
   m_FontStyle: 0
   m_RichText: 1
   m_Font: {fileID: 12800000, guid: b44e0905eaa40914f9c28834f2843f19, type: 3}
@@ -19838,7 +19838,7 @@ Transform:
   m_GameObject: {fileID: 1965590569}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -2.22, y: 4.04, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0, y: 1, z: 1}
   m_Children:
   - {fileID: 1085687341}
   - {fileID: 812581088}
@@ -19859,7 +19859,7 @@ TextMesh:
   m_GameObject: {fileID: 1965590569}
   m_Text: 'Current Object:'
   m_OffsetZ: 0
-  m_CharacterSize: 0
+  m_CharacterSize: 0.2
   m_LineSpacing: 1
   m_Anchor: 0
   m_Alignment: 0
