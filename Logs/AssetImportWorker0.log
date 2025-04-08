@@ -1,0 +1,1342 @@
+Unity Editor version:    6000.0.37f1 (090b7797214c)
+Branch:                  6000.0/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 15.3.2 (Build 24D81)
+Darwin version:          24.3.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        32768 MB
+Using pre-set license
+Pro License: YES
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+/Users/lars.engel/dev/audiogame
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+61520
+-job-worker-count
+4
+-background-job-worker-count
+8
+-gc-helper-count
+1
+Successfully changed project path to: /Users/lars.engel/dev/audiogame
+/Users/lars.engel/dev/audiogame
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8340457536]  Target information:
+
+Player connection [8340457536]  * "[IP] 172.18.34.58 [Port] 0 [Flags] 2 [Guid] 3129345860 [EditorId] 3129345860 [Version] 1048832 [Id] OSXEditor(0,MB-10000592) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8340457536]  * "[IP] 10.20.4.27 [Port] 0 [Flags] 2 [Guid] 3129345860 [EditorId] 3129345860 [Version] 1048832 [Id] OSXEditor(0,MB-10000592) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8340457536]  * "[IP] 172.17.105.254 [Port] 0 [Flags] 2 [Guid] 3129345860 [EditorId] 3129345860 [Version] 1048832 [Id] OSXEditor(0,MB-10000592) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8340457536] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8340457536] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 4
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 5.70 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.37f1 (090b7797214c)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/lars.engel/dev/audiogame/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M1 Pro (high power)
+Metal devices available: 1
+0: Apple M1 Pro (high power)
+Using device Apple M1 Pro (high power)
+Initializing Metal device caps: Apple M1 Pro
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56242
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.0.37f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.0.37f1/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.0.37f1/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Registered in 0.004441 seconds.
+- Loaded All Assemblies, in  0.325 seconds
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+[usbmuxd] Send listen message
+Native extension for iOS target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 98 ms
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.981 seconds
+Domain Reload Profiling: 4307ms
+	BeginReloadAssembly (105ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (142ms)
+		LoadAssemblies (107ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (138ms)
+			TypeCache.Refresh (137ms)
+				TypeCache.ScanAssembly (125ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (3982ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3947ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3734ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (50ms)
+			ProcessInitializeOnLoadAttributes (105ms)
+			ProcessInitializeOnLoadMethodAttributes (56ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.506 seconds
+Refreshing native plugins compatible for Editor in 0.65 ms, found 2 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.71 ms, found 2 plugins.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.611 seconds
+Domain Reload Profiling: 1113ms
+	BeginReloadAssembly (112ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (324ms)
+		LoadAssemblies (268ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (102ms)
+			TypeCache.Refresh (83ms)
+				TypeCache.ScanAssembly (69ms)
+			BuildScriptInfoCaches (15ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (611ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (510ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (285ms)
+			ProcessInitializeOnLoadMethodAttributes (125ms)
+			AfterProcessingInitializeOnLoad (1ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (2ms)
+Launching external process: /Applications/Unity/Hub/Editor/6000.0.37f1/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.04 seconds
+Refreshing native plugins compatible for Editor in 0.68 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 2596 unused Assets / (0.6 MB). Loaded Objects now: 3073.
+Memory consumption went from 70.6 MB to 70.1 MB.
+Total: 8.912791 ms (FindLiveObjects: 0.366584 ms CreateObjectMapping: 0.069000 ms MarkObjects: 7.994667 ms  DeleteObjects: 0.481583 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 894346.145901 seconds.
+  path: Assets/Sounds/SOUNDS/05_MargalsZimmer/closeBook.ogg
+  artifactKey: Guid(bc7858b6403854598951ec9353a0debe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/05_MargalsZimmer/closeBook.ogg using Guid(bc7858b6403854598951ec9353a0debe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8b03a9492f1c20dd1fcface44c3a28a0') in 0.076817917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Scripts/SoundOptionBehavior.cs
+  artifactKey: Guid(b1338e4aa153c1b4bb4169daaed4042f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/SoundOptionBehavior.cs using Guid(b1338e4aa153c1b4bb4169daaed4042f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '655e52cdde15c6b68482d0ee423595e5') in 0.006691708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Sounds/SOUNDS/05_MargalsZimmer/pickUpSword.ogg
+  artifactKey: Guid(7b0c7593638b14ea88f08a4a5cfddc13) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/05_MargalsZimmer/pickUpSword.ogg using Guid(7b0c7593638b14ea88f08a4a5cfddc13) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '51d8369c68a42337d341ed77e8f8969a') in 0.023684625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Scripts/IntroBehavior.cs
+  artifactKey: Guid(cb78c1bffa7234c739e8ba810718e9f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/IntroBehavior.cs using Guid(cb78c1bffa7234c739e8ba810718e9f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6ff5c10f7af00abe8f36636de12c8caf') in 0.003388625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000175 seconds.
+  path: Assets/NiceVibrations/Demo/Sprites/NiceVibrationsLogo.png
+  artifactKey: Guid(fd3f91061e1f3a14596fb1ff6fb30623) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/Sprites/NiceVibrationsLogo.png using Guid(fd3f91061e1f3a14596fb1ff6fb30623) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '57b71dec7608df30ece9d725c07deee9') in 0.037153166 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000099 seconds.
+  path: Assets/Sounds/VOICE/Button/b02.ogg
+  artifactKey: Guid(c53961ba983e8614dab71e950ec318d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b02.ogg using Guid(c53961ba983e8614dab71e950ec318d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d0109b2c0f267bdfec9aa755bc4eb1d') in 0.024780458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/Sounds/PlaceHolder/swipeLeft_placeholder.mp3
+  artifactKey: Guid(fb6581ecb573045a2897350e9683758d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/PlaceHolder/swipeLeft_placeholder.mp3 using Guid(fb6581ecb573045a2897350e9683758d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '808c3b5d67b98d064fa27415577bbf19') in 0.017325958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/NiceVibrations/Demo/Sprites/MoreMountainsLogo.png
+  artifactKey: Guid(c390b244a9c964975a16094cbc703dc5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/Sprites/MoreMountainsLogo.png using Guid(c390b244a9c964975a16094cbc703dc5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e4140e895d22963a2b8d48d5bff4580a') in 0.009613 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Sounds/PlaceHolder/intro_placeholder.mp3
+  artifactKey: Guid(814e8096b3ae045209d01493fe363bd0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/PlaceHolder/intro_placeholder.mp3 using Guid(814e8096b3ae045209d01493fe363bd0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c97f1ea1a348fd38b5f90abc7ea5370') in 0.020704417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000195 seconds.
+  path: Assets/NiceVibrations/Demo/Sprites/DemoBackground.jpg
+  artifactKey: Guid(39cee9df0b1ad5c48be457ddfff032a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/Sprites/DemoBackground.jpg using Guid(39cee9df0b1ad5c48be457ddfff032a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3c43059daa5bd1fd6f55544208c18815') in 0.008893834 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/Sounds/SOUNDS/dogBarkingAndWhining.ogg
+  artifactKey: Guid(c6cc7b5498e284b71a39e91daaa3ce7c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/dogBarkingAndWhining.ogg using Guid(c6cc7b5498e284b71a39e91daaa3ce7c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f03624de985578ff76f4ce9eef2c83dc') in 0.068182834 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/Scripts/ObjectManager.cs
+  artifactKey: Guid(0fb5d009d5d2fe446a3cf96681e069c4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/ObjectManager.cs using Guid(0fb5d009d5d2fe446a3cf96681e069c4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'faf514f393d42fe42bfab0e5e6efa5e0') in 0.002137584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Sounds/SOUNDS/knockDoor.ogg
+  artifactKey: Guid(82b8c65233e4a4e23b782294fd3bc2a6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/knockDoor.ogg using Guid(82b8c65233e4a4e23b782294fd3bc2a6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7afe84efff46244d182f4fd015c65086') in 0.034227334 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000138 seconds.
+  path: Assets/Scripts/ConversationManager.cs
+  artifactKey: Guid(b512ebd2642651b44a34d0952412c9e1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/ConversationManager.cs using Guid(b512ebd2642651b44a34d0952412c9e1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0f553eb71a6737764ed201b3e21ef16c') in 0.002508042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000153 seconds.
+  path: Assets/Sounds/SOUNDS/04_Own_Room/closeCloset.ogg
+  artifactKey: Guid(274b3d8048f13464b803d2d4cd1dbd6b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/04_Own_Room/closeCloset.ogg using Guid(274b3d8048f13464b803d2d4cd1dbd6b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f06c5101919af3058c8e96dec5838468') in 0.023228709 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/NiceVibrations/Demo/Sprites/RoundedCorners10Stroke5.png
+  artifactKey: Guid(e36326d5becb67447b0d46bb03a3b8f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/Sprites/RoundedCorners10Stroke5.png using Guid(e36326d5becb67447b0d46bb03a3b8f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6bdd7fa1d0033f6ed06bbee635f17daf') in 0.008182583 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/Sounds/SOUNDS/01_Main_Room/packBread.ogg
+  artifactKey: Guid(0918e76b68f104d22a11e0c460b0f89d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/01_Main_Room/packBread.ogg using Guid(0918e76b68f104d22a11e0c460b0f89d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4b0f2f86c33306505782acd546fae353') in 0.024072917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/Sounds/VOICE/Button/b04.ogg
+  artifactKey: Guid(3a83e346b315860499fefa8768902b8b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b04.ogg using Guid(3a83e346b315860499fefa8768902b8b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a036bd49424d27c2cf483de4493d0c7') in 0.024047042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Sounds/MUSIC/M0002.ogg
+  artifactKey: Guid(0047d58f0bf574a46b619606ce0e8824) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/MUSIC/M0002.ogg using Guid(0047d58f0bf574a46b619606ce0e8824) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ab4098642bccdb3cc7ec51e3892c1d15') in 0.068563833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Sounds/SOUNDS/choicesAvailable.ogg
+  artifactKey: Guid(33dad170729e64318a685c663efda788) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/choicesAvailable.ogg using Guid(33dad170729e64318a685c663efda788) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e00951cfba8166085228976ff16d99f9') in 0.023411959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000184 seconds.
+  path: Assets/Sounds/SOUNDS/05_MargalsZimmer/turnPage.ogg
+  artifactKey: Guid(7424ff1c062fc4678a8bf23f940a2ad1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/05_MargalsZimmer/turnPage.ogg using Guid(7424ff1c062fc4678a8bf23f940a2ad1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '009e2641273b952314729ca3c5df5d15') in 0.022888167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Sounds/SOUNDS/peaks/choicesAvailable.ogg.reapeaks
+  artifactKey: Guid(6a9826efc8c039849998154f9a5fb7bc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/peaks/choicesAvailable.ogg.reapeaks using Guid(6a9826efc8c039849998154f9a5fb7bc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '87a66e66cae6398dfba4bb3d1b74b196') in 0.002942666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/Sounds/MUSIC/M0003.ogg
+  artifactKey: Guid(1f9a6b291818849adb806098af3867cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/MUSIC/M0003.ogg using Guid(1f9a6b291818849adb806098af3867cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd3ad4ced7405d60e590922ce34352f9') in 0.054096875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000121 seconds.
+  path: Assets/Scripts/OptionTypesEnum.cs
+  artifactKey: Guid(f7536fde4cc59314fbb6aec7eaa91fd2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/OptionTypesEnum.cs using Guid(f7536fde4cc59314fbb6aec7eaa91fd2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a022d4e839438c6111d183dd4b833d79') in 0.001947375 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000159 seconds.
+  path: Assets/Sounds/VOICE/Button/b03.ogg
+  artifactKey: Guid(165afff84cd20564083d1675b176f3dc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b03.ogg using Guid(165afff84cd20564083d1675b176f3dc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ebed763dd39fe1ecdfde9a14a3833895') in 0.025798958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000173 seconds.
+  path: Assets/Scripts/BaseSwipeBehavior.cs
+  artifactKey: Guid(4f88fcdedd2083f4eb42f5bb7bb78895) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/BaseSwipeBehavior.cs using Guid(4f88fcdedd2083f4eb42f5bb7bb78895) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5b685995b0ef64488f7013fd60f66bde') in 0.002384458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Sounds/Option1_read.wav
+  artifactKey: Guid(a96f85a9cbf80af499948f34c517273c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/Option1_read.wav using Guid(a96f85a9cbf80af499948f34c517273c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '55aa7e8fd67fd14f9e2db48b4671c549') in 0.025024 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000085 seconds.
+  path: Assets/Sounds/VOICE/Button/b28.ogg
+  artifactKey: Guid(5f8b1a57f32d7f64787bacf6436e6d95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b28.ogg using Guid(5f8b1a57f32d7f64787bacf6436e6d95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7e7722b3514f0004eb2bcf1357d76b68') in 0.024839375 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000196 seconds.
+  path: Assets/Sounds/VOICE/Button/b22.ogg
+  artifactKey: Guid(21c4b248463b4bd46b6425be778459a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b22.ogg using Guid(21c4b248463b4bd46b6425be778459a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ab39d47cd4405855a6c954aae00296d') in 0.023720125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000157 seconds.
+  path: Assets/Sounds/VOICE/Button/b24.ogg
+  artifactKey: Guid(dd54fce9354f9fd4ebbe5d213bfd6b59) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b24.ogg using Guid(dd54fce9354f9fd4ebbe5d213bfd6b59) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b39646900ca7a7be2060bd586c476eb2') in 0.023076917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000148 seconds.
+  path: Assets/Sounds/VOICE/Button/b18.ogg
+  artifactKey: Guid(bb0a4e48f913aa54dbdba2c9542f434b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b18.ogg using Guid(bb0a4e48f913aa54dbdba2c9542f434b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f29cb3ca7da754b2335f3689d2e6bff5') in 0.023368459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/NiceVibrations/license.txt
+  artifactKey: Guid(f9ff93c147dfee84d8f028941c0f9af2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/license.txt using Guid(f9ff93c147dfee84d8f028941c0f9af2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f7599a86074b32c1a0608a583988ada0') in 0.001993833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000142 seconds.
+  path: Assets/Sounds/SOUNDS/01_Main_Room/openCabinet.ogg
+  artifactKey: Guid(9d8abe85849d7432f9921925a9d479a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/01_Main_Room/openCabinet.ogg using Guid(9d8abe85849d7432f9921925a9d479a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a28f3981bde2b371377b909ece784dd5') in 0.023676667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(2cda990e2423bbf4892e6590ba056729) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(2cda990e2423bbf4892e6590ba056729) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73c2c6e88bcd31bb0fefb842262c5c18') in 0.00197075 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Scripts/AbstractHoldBehavior.cs
+  artifactKey: Guid(dd67ffa6721fb0c4299492c7222e163b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/AbstractHoldBehavior.cs using Guid(dd67ffa6721fb0c4299492c7222e163b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '03df076cc886861bdb2bff57920cac6c') in 0.001872875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/NiceVibrations/Demo/NiceVibrationsDemo.unity
+  artifactKey: Guid(e82ce5e3c1fb14a34aa626ea6c06ac51) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/NiceVibrationsDemo.unity using Guid(e82ce5e3c1fb14a34aa626ea6c06ac51) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd9103b11db844f11f974f6eb854d090c') in 0.003922875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Sounds/VOICE/Button/b01.ogg
+  artifactKey: Guid(49cd1c3d7ccbd634c957a1415a9b5685) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b01.ogg using Guid(49cd1c3d7ccbd634c957a1415a9b5685) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2713706fd07509b118d2ae558355dc08') in 0.023961333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000212 seconds.
+  path: Assets/Scripts/SkipConversationBehavior.cs
+  artifactKey: Guid(ee2cbfcc3fa42c74c83b2165c02714a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/SkipConversationBehavior.cs using Guid(ee2cbfcc3fa42c74c83b2165c02714a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f34fd751a714c2a46b2256afd14cc629') in 0.003184459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000175 seconds.
+  path: Assets/Sounds/Option3_read.wav
+  artifactKey: Guid(e08c5a25977977240a22ba152e5c7461) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/Option3_read.wav using Guid(e08c5a25977977240a22ba152e5c7461) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '139588867d2175ef79167be8bd4b1c2b') in 0.025652584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000206 seconds.
+  path: Assets/Sounds/VOICE/Button/b05.ogg
+  artifactKey: Guid(728ffd7d3a3577f43ab65e013547b181) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b05.ogg using Guid(728ffd7d3a3577f43ab65e013547b181) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '13955e11bf25c025aaafb4753602bf08') in 0.024190917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/Sounds/VOICE/Button/b15.ogg
+  artifactKey: Guid(05a114df97abb454797c1d86ef8744df) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b15.ogg using Guid(05a114df97abb454797c1d86ef8744df) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd30a206413efd48bd143ebc5969a9268') in 0.023897083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/Sounds/SOUNDS/horseWagon.2.ogg
+  artifactKey: Guid(5cf98a20b984945239ba5f84c55b51f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/horseWagon.2.ogg using Guid(5cf98a20b984945239ba5f84c55b51f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2437b0eeb71269170aece0c7877c608') in 0.038088042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Prefabs/Conversation.prefab
+  artifactKey: Guid(9506cf835a9e6894f903d5d7652d506e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Conversation.prefab using Guid(9506cf835a9e6894f903d5d7652d506e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da3146360d3a8abf7c77238a02b1bb44') in 0.016235958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Sounds/SOUNDS/02_MargalsHaus/openDrawer.ogg
+  artifactKey: Guid(3193296eab1f4444db5a9fd477cfdf40) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/02_MargalsHaus/openDrawer.ogg using Guid(3193296eab1f4444db5a9fd477cfdf40) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64c9d6f32c4559feb576f9c6c4353ca7') in 0.061203042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000149 seconds.
+  path: Assets/Sounds/SOUNDS/01_Main_Room/openLetter.ogg
+  artifactKey: Guid(26606abb1b8974936bdc704d6dd83eaa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/01_Main_Room/openLetter.ogg using Guid(26606abb1b8974936bdc704d6dd83eaa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c4ea81e6c02fa7886d45aa106399f968') in 0.029980084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000129 seconds.
+  path: Assets/Sounds/SOUNDS/01_Main_Room/woodpecker.ogg
+  artifactKey: Guid(37014b10c4fd942ed8f914e4e0328a7e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/01_Main_Room/woodpecker.ogg using Guid(37014b10c4fd942ed8f914e4e0328a7e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1a1dfb64657a632f0d3c97afbe54084c') in 0.024635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000153 seconds.
+  path: Assets/Sounds/VOICE/Button/b10.ogg
+  artifactKey: Guid(4d0fdc249a4fadb41855ec47811b27f1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b10.ogg using Guid(4d0fdc249a4fadb41855ec47811b27f1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2aea3942a554c190b404e07617aa9844') in 0.02628375 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000188 seconds.
+  path: Assets/Scripts/OptionProperties.cs
+  artifactKey: Guid(bde0b649b5bd8e14b9d559ef82d167fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/OptionProperties.cs using Guid(bde0b649b5bd8e14b9d559ef82d167fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '640b5717cdd998fe93f28ad04ccd29e2') in 0.001960959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000115 seconds.
+  path: Assets/Sounds/VOICE/Button/b17.ogg
+  artifactKey: Guid(f517be83488b29041917de5cb2548697) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b17.ogg using Guid(f517be83488b29041917de5cb2548697) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f0a6ae02bc0abb9c3d1a4490cfdbbf42') in 0.024395292 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000118 seconds.
+  path: Assets/NiceVibrations/Demo/Scripts/NiceVibrationsDemoManager.cs
+  artifactKey: Guid(0fcb22e40f5210c45b204bd54973d273) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/Scripts/NiceVibrationsDemoManager.cs using Guid(0fcb22e40f5210c45b204bd54973d273) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5f8e07743c7ff2b66a3afb803e3cc93e') in 0.003485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000099 seconds.
+  path: Assets/Scripts/ConversationProperties.cs
+  artifactKey: Guid(243c02ccfbe2d914b9c221d20f44fd68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/ConversationProperties.cs using Guid(243c02ccfbe2d914b9c221d20f44fd68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6a37318744cd52f426ccdbe7cf311dd') in 0.001941459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Sounds/Option5_read.wav
+  artifactKey: Guid(bb9760af5654f4a4aa028d4ffc818f48) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/Option5_read.wav using Guid(bb9760af5654f4a4aa028d4ffc818f48) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23a8921c0c4988c1c39c937ab48da7f7') in 0.024574083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000249 seconds.
+  path: Assets/Sounds/VOICE/Button/b34.ogg
+  artifactKey: Guid(bbe9642e21f374a4cbd85f7f6999c494) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b34.ogg using Guid(bbe9642e21f374a4cbd85f7f6999c494) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8b47576bd5e206bf83291af8eef1c832') in 0.0236125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Sounds/VOICE/Button/b48.ogg
+  artifactKey: Guid(7cec8fcfff25a564cbec225a7862949f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b48.ogg using Guid(7cec8fcfff25a564cbec225a7862949f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5c4f007698832e8e32978c68750f952b') in 0.024567125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Sounds/VOICE/Button/b54.ogg
+  artifactKey: Guid(f3d40d7f92961b7409132edf45480cb2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b54.ogg using Guid(f3d40d7f92961b7409132edf45480cb2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e48727f613289934a5fe605bbdaa93a') in 0.024312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/Sounds/VOICE/Conversation/Erklärung.ogg
+  artifactKey: Guid(faee09d5fef730f4791a02f727095100) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/Erklärung.ogg using Guid(faee09d5fef730f4791a02f727095100) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2236a210b13ab4036d8868f3220c8979') in 0.061099417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000160 seconds.
+  path: Assets/Sounds/VOICE/Button/b43.ogg
+  artifactKey: Guid(043eeaabc92d1ef47a22e31804e606b5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b43.ogg using Guid(043eeaabc92d1ef47a22e31804e606b5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d1642fdcfdaaaef54a63ed5dbc51553') in 0.023779291 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/Sounds/VOICE/Button/b58.ogg
+  artifactKey: Guid(714543b55c244e44ba3802fcfe00e6da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b58.ogg using Guid(714543b55c244e44ba3802fcfe00e6da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9710a392f407f6acaada4e8eab78bbfd') in 0.0245645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/Sounds/VOICE/Button/b57.ogg
+  artifactKey: Guid(b910de090dfc44a43931c4208189d0d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b57.ogg using Guid(b910de090dfc44a43931c4208189d0d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e514e6fa529344eb6128c17fc6e0b96') in 0.0240055 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Sounds/VOICE/Button/b52.ogg
+  artifactKey: Guid(c81816796d9d3e04d9f7f798b59afa85) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b52.ogg using Guid(c81816796d9d3e04d9f7f798b59afa85) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '20ea53c671683576705f8ded49c6b8f5') in 0.023868833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000184 seconds.
+  path: Assets/Sounds/VOICE/Button/b50.ogg
+  artifactKey: Guid(64fa585ae87512343bb49729b268f975) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b50.ogg using Guid(64fa585ae87512343bb49729b268f975) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8ccdfc632e657425a6a594263e8faba1') in 0.024225833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000135 seconds.
+  path: Assets/Sounds/VOICE/Button/b47.ogg
+  artifactKey: Guid(5cbd70a3735da1e43b7cd2d403ecfafe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b47.ogg using Guid(5cbd70a3735da1e43b7cd2d403ecfafe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af07fa4a6995461c2534c6d9b759c4d1') in 0.025631209 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/Sounds/VOICE/Button/b49.ogg
+  artifactKey: Guid(26b3dd2a0e875ca429ffe4357b8579f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b49.ogg using Guid(26b3dd2a0e875ca429ffe4357b8579f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9669305e5d4265cf8677a858d9588bf') in 0.024281666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000175 seconds.
+  path: Assets/Sounds/VOICE/Button/b37.ogg
+  artifactKey: Guid(6dca0cd60cdcb72439960eddfc09c258) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b37.ogg using Guid(6dca0cd60cdcb72439960eddfc09c258) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ef3dec3f3ea66f56e24f1296a0099d96') in 0.023686916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/Sounds/VOICE/Button/b36.ogg
+  artifactKey: Guid(74974303b5d53e6409c2cc481d4302f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b36.ogg using Guid(74974303b5d53e6409c2cc481d4302f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff3ad9bfbd1f019d32d41c8bcc3aa0f1') in 0.023591375 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Sounds/VOICE/Button/b44.ogg
+  artifactKey: Guid(9839b304b55a66e41af05b5526559d58) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b44.ogg using Guid(9839b304b55a66e41af05b5526559d58) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '395ddf56b15ec5b43dedb3e6ae8ed9bd') in 0.023848916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Sounds/VOICE/Button/b61.ogg
+  artifactKey: Guid(3c787de69f1b90f4bb5faf22fb2a0b59) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b61.ogg using Guid(3c787de69f1b90f4bb5faf22fb2a0b59) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '21f661050e83378bc770a58e1d4ad671') in 0.022664792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/Sounds/SOUNDS/dogBarking.ogg
+  artifactKey: Guid(bb61a64444d49437e85d5142bf4de644) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/dogBarking.ogg using Guid(bb61a64444d49437e85d5142bf4de644) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '930810a30d52874e0f3501b9e787e769') in 0.025152625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000172 seconds.
+  path: Assets/Prefabs/AudioSource.prefab
+  artifactKey: Guid(f4d2b13581baf439e9b51d7370ef7bc3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/AudioSource.prefab using Guid(f4d2b13581baf439e9b51d7370ef7bc3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc07b4da640e19f3f821f54fd6770184') in 0.010661625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000145 seconds.
+  path: Assets/NiceVibrations/Common/Scripts/MMVibrationManager.cs
+  artifactKey: Guid(20c4424cca8b44ea9aa36cd233abf0d8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Common/Scripts/MMVibrationManager.cs using Guid(20c4424cca8b44ea9aa36cd233abf0d8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f260b597a1a09a57befc11833f069bb6') in 0.005552125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000127 seconds.
+  path: Assets/Sounds/MUSIC/M0006.ogg
+  artifactKey: Guid(27d6fef91fd614f96b6eaf129fc868bf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/MUSIC/M0006.ogg using Guid(27d6fef91fd614f96b6eaf129fc868bf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b032f0c564f367afdd45f0c9421b83f5') in 0.716317875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v055.ogg
+  artifactKey: Guid(a5b6c8075dcdbab4bbe1ff21a5abec36) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v055.ogg using Guid(a5b6c8075dcdbab4bbe1ff21a5abec36) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6ebbbd46d067259ab883ee4635bb31d0') in 0.083980125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v056.ogg
+  artifactKey: Guid(c3259f0acb29bac45898275745d3347a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v056.ogg using Guid(c3259f0acb29bac45898275745d3347a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b307c6c209d8af08e16fac93847e709f') in 0.0424485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000154 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v029.ogg
+  artifactKey: Guid(4c9bda5f159ab53408c469a1c5d0ee52) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v029.ogg using Guid(4c9bda5f159ab53408c469a1c5d0ee52) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5bb80ebc46f92ec658f75fd7fffa75b5') in 0.032527333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v046.ogg
+  artifactKey: Guid(82dc8e247a8ad4042934033df324be5c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v046.ogg using Guid(82dc8e247a8ad4042934033df324be5c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '93d9979e2624b70b9f3a3e042ba9cc25') in 0.029692708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v044.ogg
+  artifactKey: Guid(9ae5e9027b767a84786ca69ff37ae43b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v044.ogg using Guid(9ae5e9027b767a84786ca69ff37ae43b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de3397e2e09848bf8fc870ed1b31b3e9') in 0.048709125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v030.ogg
+  artifactKey: Guid(ff59f36fb9982c740889d47e9fb0f75a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v030.ogg using Guid(ff59f36fb9982c740889d47e9fb0f75a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1de66bc23c5852456d388a50d2167553') in 0.028230958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v024.ogg
+  artifactKey: Guid(0a56e75a3a0b1c44ca76eb6e9a0137e0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v024.ogg using Guid(0a56e75a3a0b1c44ca76eb6e9a0137e0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4614586c4121c43bd7f723f6cd736f0a') in 0.056617459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000162 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v020.ogg
+  artifactKey: Guid(adb2f90dbb57fed4d8baa2dc04e9cace) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v020.ogg using Guid(adb2f90dbb57fed4d8baa2dc04e9cace) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8979fa7e149647a1e3f3d398d6d5f6e0') in 0.072085083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000223 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v061.ogg
+  artifactKey: Guid(fb7c8a52cf37563448bcf595abdfd215) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v061.ogg using Guid(fb7c8a52cf37563448bcf595abdfd215) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '42de428227cc5f3f0c13904362877eea') in 0.051964417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000151 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v075.ogg
+  artifactKey: Guid(49da68ee50acb274ea0fbfabc7d08b7c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v075.ogg using Guid(49da68ee50acb274ea0fbfabc7d08b7c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '001548e9d22e60c8d890312abe07e435') in 0.02408525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000171 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v060.ogg
+  artifactKey: Guid(bbedabcf79b9bff4393111171af5e97b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v060.ogg using Guid(bbedabcf79b9bff4393111171af5e97b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bf8b69a11e16be4fe09f5c348fb3f882') in 0.03372025 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v066.ogg
+  artifactKey: Guid(f6a49bc18413ae04baea0a1b22f72bd5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v066.ogg using Guid(f6a49bc18413ae04baea0a1b22f72bd5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ad74e9f10f36709e7e899c94f7e8ed86') in 0.025949708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000136 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v064.ogg
+  artifactKey: Guid(b55bb432c2ea92e4e9c60e74f9b37494) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v064.ogg using Guid(b55bb432c2ea92e4e9c60e74f9b37494) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b2b2d455ea38fe16bfdf67ecb9b1820') in 0.023822417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v063.ogg
+  artifactKey: Guid(778522c1278d0594da650452d9c7908c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v063.ogg using Guid(778522c1278d0594da650452d9c7908c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '96c21a4784205b3aa58ee6d1ee8c3ac6') in 0.033847333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v015.ogg
+  artifactKey: Guid(5adfc26b8fce00243b3821947664b5b2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v015.ogg using Guid(5adfc26b8fce00243b3821947664b5b2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b0aa5391d88336cfc9f10a52235be0ad') in 0.205594792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000152 seconds.
+  path: Assets/Sounds/SOUNDS/04_Own_Room/wearShirt.ogg
+  artifactKey: Guid(294f29e7a418c4e64be9bda13b10a2f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/04_Own_Room/wearShirt.ogg using Guid(294f29e7a418c4e64be9bda13b10a2f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7d9a9a345fd25cef7611b8da628e7189') in 0.025725833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/NiceVibrations/Demo/Sprites/NiceVibrationsIcon.png
+  artifactKey: Guid(e476cabf3fcccca4f9b16d5fd396b04b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Demo/Sprites/NiceVibrationsIcon.png using Guid(e476cabf3fcccca4f9b16d5fd396b04b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '44f93f231167e4ca17102b0ab0aa8074') in 0.012190833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Scripts/SwipeDirection.cs
+  artifactKey: Guid(d0eccc2c646787645bb756622f7e8999) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/SwipeDirection.cs using Guid(d0eccc2c646787645bb756622f7e8999) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '72fc7050d97a0cdb191695f27de045b9') in 0.002072292 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Sounds/VOICE/Button/b33.ogg
+  artifactKey: Guid(60cc09e7d2f2c024dba7906e9bf55693) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b33.ogg using Guid(60cc09e7d2f2c024dba7906e9bf55693) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5b705c298cce986c320cbefddf6cab0') in 0.023425917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000151 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v025.ogg
+  artifactKey: Guid(f259c5168fd363742b13e0145454a0d6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v025.ogg using Guid(f259c5168fd363742b13e0145454a0d6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '112b2f34eb0563f7b3cf02181e8e5fb4') in 0.03948125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000114 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v090.ogg
+  artifactKey: Guid(dd3fe922bbaccaa44b4e758aade3a393) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v090.ogg using Guid(dd3fe922bbaccaa44b4e758aade3a393) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6704d28249c4e994fda0344b0a412ed6') in 0.041262541 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000160 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v081.ogg
+  artifactKey: Guid(410af42b144e5684d8457b4eb20df5d8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v081.ogg using Guid(410af42b144e5684d8457b4eb20df5d8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ebaa0d495f7a1e11dade556e37dcd984') in 0.023110541 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000166 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v084.ogg
+  artifactKey: Guid(d0c97df2f5f5a714dbf54660316ac7ea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v084.ogg using Guid(d0c97df2f5f5a714dbf54660316ac7ea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd59f6b882b8db61c859de1e8d09b0505') in 0.025297833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v091.ogg
+  artifactKey: Guid(765ca833bd288a142a6bb78fbac3dbde) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v091.ogg using Guid(765ca833bd288a142a6bb78fbac3dbde) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e4d4526747ec34b88be97b17918efb87') in 0.026870667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000197 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v093.ogg
+  artifactKey: Guid(828370e3b0c5a2347af6bc4acdb39c9b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v093.ogg using Guid(828370e3b0c5a2347af6bc4acdb39c9b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b121e4076a2fd5748f54cbe1d944dd63') in 0.030368333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v088.ogg
+  artifactKey: Guid(02fc495f1e047d8458ca7376a3fd0d59) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v088.ogg using Guid(02fc495f1e047d8458ca7376a3fd0d59) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '55ad3d229a09c3a82c5dad3c353b8054') in 0.028151125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000166 seconds.
+  path: Assets/Sounds/VOICE/Ortsangaben/o3.ogg
+  artifactKey: Guid(47ac3640a550b1c48a5ce2fc1a972652) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Ortsangaben/o3.ogg using Guid(47ac3640a550b1c48a5ce2fc1a972652) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2e9d9484fb7689f54c362c4a50b437c') in 0.025432667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v101.ogg
+  artifactKey: Guid(d0b77fee0b3cc774a8d5bc158b11c4bb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v101.ogg using Guid(d0b77fee0b3cc774a8d5bc158b11c4bb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c3661a30e8fdb1aec8dff32c21285873') in 0.024415125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Sounds/VOICE/Ortsangaben/o4.ogg
+  artifactKey: Guid(08c7cc6f5f4a8124aa4debf0d5911ffb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Ortsangaben/o4.ogg using Guid(08c7cc6f5f4a8124aa4debf0d5911ffb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01dc6bfe91874c827fee0c919a9d16dd') in 0.025077542 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000142 seconds.
+  path: Assets/Sounds/VOICE/Ortsangaben/o5.ogg
+  artifactKey: Guid(a78855f216c2be6489f402539f38261f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Ortsangaben/o5.ogg using Guid(a78855f216c2be6489f402539f38261f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '679ba8999bb83d5a6eab008135c81f26') in 0.026187292 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000248 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v085.ogg
+  artifactKey: Guid(056669e1d61a8774396cb08425892885) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v085.ogg using Guid(056669e1d61a8774396cb08425892885) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bf7ffadf27a670b729ae657a9b0424ed') in 0.043836292 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v095.ogg
+  artifactKey: Guid(e317a2f2ac5579e4c865ff511fff0ba5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v095.ogg using Guid(e317a2f2ac5579e4c865ff511fff0ba5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '29998edb7bbb566033f8b51fe3ea3480') in 0.031350708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000113 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v089.ogg
+  artifactKey: Guid(fcd72fad386aa874496a0300194ae395) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v089.ogg using Guid(fcd72fad386aa874496a0300194ae395) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb330d159badc5ad905d11938102f66a') in 0.120694458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000173 seconds.
+  path: Assets/Sounds/VOICE/Tutorials/Erklärung.ogg
+  artifactKey: Guid(e2ba8eb3155cb034481418945b3ad2f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Tutorials/Erklärung.ogg using Guid(e2ba8eb3155cb034481418945b3ad2f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bef9e22ba4998ccca59dd04c65d046ac') in 0.064243291 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/Sounds/VOICE/Tutorials/tutorial06.ogg
+  artifactKey: Guid(cae6f5ce46aca7e4fa487fe256f0aeca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Tutorials/tutorial06.ogg using Guid(cae6f5ce46aca7e4fa487fe256f0aeca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9426ca929a2ca07278d849271574741a') in 0.046975958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000235 seconds.
+  path: Assets/Sounds/VOICE/Tutorials/tutorial08.ogg
+  artifactKey: Guid(175e5c0b27e106743896bdfa6960eba0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Tutorials/tutorial08.ogg using Guid(175e5c0b27e106743896bdfa6960eba0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd74ee39e1b4e4400fef81c1a2ba122ee') in 0.03113225 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Sounds/SOUNDS/07_Bathroom/peaks/waterInFace.ogg.reapeaks
+  artifactKey: Guid(a16861b41f7165843b302f5c66e41718) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/07_Bathroom/peaks/waterInFace.ogg.reapeaks using Guid(a16861b41f7165843b302f5c66e41718) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '07fa41035026c70a566c12b37d6b7044') in 0.00249425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/NiceVibrations/Common/Plugins/Android/AndroidManifest.xml
+  artifactKey: Guid(381a7af7ed6ac314db34d78323925e29) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/NiceVibrations/Common/Plugins/Android/AndroidManifest.xml using Guid(381a7af7ed6ac314db34d78323925e29) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '056293b19e576f855e8e63c168b124ce') in 0.002211084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000176 seconds.
+  path: Assets/Sounds/VOICE/Tutorials/tutorial02.ogg
+  artifactKey: Guid(0102cd281db225a4cb9b51a7c5a0e993) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Tutorials/tutorial02.ogg using Guid(0102cd281db225a4cb9b51a7c5a0e993) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e617117604cbeb9a2a69adefed89f31b') in 0.043058083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000178 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v106.ogg
+  artifactKey: Guid(d82b8cee59582b646bb30887ce65f50d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v106.ogg using Guid(d82b8cee59582b646bb30887ce65f50d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b92606f8b06ea37e769b2dba291cbcf') in 0.02035 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000115 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v086.ogg
+  artifactKey: Guid(2003f68d75d247343906ff62d8049d51) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v086.ogg using Guid(2003f68d75d247343906ff62d8049d51) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ec2174722bd6c046aec7706ead73a22') in 0.02885925 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Sounds/SOUNDS/01_Main_Room/closeCabinet.ogg
+  artifactKey: Guid(e6bf73c49255d40faaf9e7c3617f3f48) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/01_Main_Room/closeCabinet.ogg using Guid(e6bf73c49255d40faaf9e7c3617f3f48) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f74cf634c37b7486e27d1027ae2d8382') in 0.024231959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Sounds/VOICE/Button/b16.ogg
+  artifactKey: Guid(530d0969ba960d84193a032ff652c04b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b16.ogg using Guid(530d0969ba960d84193a032ff652c04b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'efc3dc72e7bd995fecdc92345699d099') in 0.024094666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000174 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v049.ogg
+  artifactKey: Guid(2f7df41a75b50cd4787c92787b9695bb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v049.ogg using Guid(2f7df41a75b50cd4787c92787b9695bb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1147053b9a96ed0c7ccb21fdcc35a5b6') in 0.057030917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v008.ogg
+  artifactKey: Guid(baa46f3861a667f4eb7a6e0956d2a253) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v008.ogg using Guid(baa46f3861a667f4eb7a6e0956d2a253) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bde8cfd18dad72487aef1cc862396dea') in 0.051027791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/Sounds/PlaceHolder/ohneSchuhe.mp3
+  artifactKey: Guid(6106103bd9c9c41e89bfc636d3aa0054) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/PlaceHolder/ohneSchuhe.mp3 using Guid(6106103bd9c9c41e89bfc636d3aa0054) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c8c2f8715919a4077ebe070bc6fecf2d') in 0.014761708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/Sounds/VOICE/Button/b41.ogg
+  artifactKey: Guid(aa210a62131041246a9bbb0dcc635b27) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b41.ogg using Guid(aa210a62131041246a9bbb0dcc635b27) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '323ff9753be095bb0479b3c0b7cd1c9c') in 0.030417459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v016.ogg
+  artifactKey: Guid(3412bbba277d5fc46a1b4a6b66350b3d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v016.ogg using Guid(3412bbba277d5fc46a1b4a6b66350b3d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f6ab79d7627befa56d97a35a0744530') in 0.053356083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/Sounds/VOICE/Button/b29.ogg
+  artifactKey: Guid(6c179b13328a15141b0cf6b4e6977e34) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b29.ogg using Guid(6c179b13328a15141b0cf6b4e6977e34) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '66f3f56adaad35665c4b79143fb2a00c') in 0.025929042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000176 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v053.ogg
+  artifactKey: Guid(ac36da9e8246bb344b0bac4dcee41940) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v053.ogg using Guid(ac36da9e8246bb344b0bac4dcee41940) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '540de42ad9cfa489ff3a79baab017046') in 0.030148708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v069.ogg
+  artifactKey: Guid(c21a26906ffacd541a71b991bbc580ec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v069.ogg using Guid(c21a26906ffacd541a71b991bbc580ec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed57c5a34a2b38d54fba7fefa0959e11') in 0.025141792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000144 seconds.
+  path: Assets/Sounds/VOICE/Tutorials/tutorial01.ogg
+  artifactKey: Guid(4f86c77c84c76f24ab99d387de566c46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Tutorials/tutorial01.ogg using Guid(4f86c77c84c76f24ab99d387de566c46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed5e00b7e569e32423dfe43108f88c2a') in 0.073185833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000152 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v033.ogg
+  artifactKey: Guid(870aca7e77eb7a54cb7c3e0d52dfe9f8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v033.ogg using Guid(870aca7e77eb7a54cb7c3e0d52dfe9f8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5925fa851319c8002df26b50c39f42e5') in 0.042772 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000314 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v043.ogg
+  artifactKey: Guid(89be184b150c30a419cd5874a3781c17) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v043.ogg using Guid(89be184b150c30a419cd5874a3781c17) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5c59ab6eacdacfb80dbba77ac8a9780b') in 0.056555625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000215 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v062.ogg
+  artifactKey: Guid(4192d63fdd15f2a47b584911813c21a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v062.ogg using Guid(4192d63fdd15f2a47b584911813c21a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '328e67f1558ff416dffd7d350f55a9a3') in 0.039122916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000223 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v057.ogg
+  artifactKey: Guid(2689f6bf54ea1714cb48d69103812fc9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v057.ogg using Guid(2689f6bf54ea1714cb48d69103812fc9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9abe7cfcb3d1d2cdf6e1fb01c516d48b') in 0.038962958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000315 seconds.
+  path: Assets/Sounds/SOUNDS/02_MargalsHaus/stairsUp.ogg
+  artifactKey: Guid(c3dbc9fbe2d9c4786b86f18a1d6e15a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/02_MargalsHaus/stairsUp.ogg using Guid(c3dbc9fbe2d9c4786b86f18a1d6e15a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '40eed109b04a7902a21ad7fb006062cd') in 0.037272416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000178 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v102.ogg
+  artifactKey: Guid(5baea2239d3054d668f059fdd27df943) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v102.ogg using Guid(5baea2239d3054d668f059fdd27df943) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4f67de15b5f655c6d2fa26f070dc5f3d') in 0.026272958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Sounds/SOUNDS/foundImportantItem.ogg
+  artifactKey: Guid(dc2f4e5a8e65a4dd9956823432c4ad28) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/foundImportantItem.ogg using Guid(dc2f4e5a8e65a4dd9956823432c4ad28) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4537536ca8a939fa31e07645326fe31f') in 0.034342375 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000114 seconds.
+  path: Assets/Graphics/bg.jpg
+  artifactKey: Guid(8dc13b0fb715142c894ff3b485eba5ad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Graphics/bg.jpg using Guid(8dc13b0fb715142c894ff3b485eba5ad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7e9dc402b34b0b0c2041fdaf686d8e9') in 0.008733791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000278 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v065.ogg
+  artifactKey: Guid(ee613b4572e776141b59ae829c587dcc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v065.ogg using Guid(ee613b4572e776141b59ae829c587dcc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3d8dd87d256d8484f9db6c9b6d05148d') in 0.0300925 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000127 seconds.
+  path: Assets/Sounds/VOICE/Button/b12.ogg
+  artifactKey: Guid(7ec9b45afbd8e3a4aaa4ff3eb3e69dec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b12.ogg using Guid(7ec9b45afbd8e3a4aaa4ff3eb3e69dec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1a901002dda7d515eb80f5370639f1a') in 0.023894708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/Sounds/SOUNDS/07_Bathroom/waterInFace.ogg
+  artifactKey: Guid(37ec1dfe32b9842c48d401722f73821e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/07_Bathroom/waterInFace.ogg using Guid(37ec1dfe32b9842c48d401722f73821e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '69d1e367b4a9825ed3e14e1f151a5c12') in 0.026599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000247 seconds.
+  path: Assets/Scripts/ToggleTextBehavior.cs
+  artifactKey: Guid(bfa496d285e0f4b8882f867db2c45aa9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/ToggleTextBehavior.cs using Guid(bfa496d285e0f4b8882f867db2c45aa9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a03c45eca1f236375dabddaefb5062a4') in 0.003759916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000128 seconds.
+  path: Assets/Sounds/SOUNDS/07_Bathroom/washFace.ogg
+  artifactKey: Guid(be3a8c89bcda041a694d77580d74331c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/SOUNDS/07_Bathroom/washFace.ogg using Guid(be3a8c89bcda041a694d77580d74331c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f8002f84fd29248ca5a902688961e87c') in 0.080472334 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000365 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v083.ogg
+  artifactKey: Guid(690298078cb0aa94192d8ef54dff2161) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v083.ogg using Guid(690298078cb0aa94192d8ef54dff2161) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '90a6f32cdb096ac6971fff563fb3816a') in 0.038993667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000147 seconds.
+  path: Assets/Sounds/VOICE/Button/b13.ogg
+  artifactKey: Guid(b53475baab294574b9731eb4dd88824e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Button/b13.ogg using Guid(b53475baab294574b9731eb4dd88824e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7a936360baa0d4af3204ffffbe6dad43') in 0.024000667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000183 seconds.
+  path: Assets/Sounds/VOICE/Conversation/v003.ogg
+  artifactKey: Guid(173972738c0600444864fbb3f735d4a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/VOICE/Conversation/v003.ogg using Guid(173972738c0600444864fbb3f735d4a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1124f058957ea8a4cf5cf9a0f5d15aa9') in 0.030760917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000203 seconds.
+  path: Assets/Sounds/AMBIENCE/aForest.ogg
+  artifactKey: Guid(879ea994113364859a57ec7d2d8ab862) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/AMBIENCE/aForest.ogg using Guid(879ea994113364859a57ec7d2d8ab862) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '15ff6d3825f6143c3bbfcac9a1bf99fd') in 0.045321083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000183 seconds.
+  path: Assets/Sounds/AMBIENCE/131_The_Bog_Standard (1).mp3
+  artifactKey: Guid(6e2d1ea35c9973148bd6c1c5ebd91df7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sounds/AMBIENCE/131_The_Bog_Standard (1).mp3 using Guid(6e2d1ea35c9973148bd6c1c5ebd91df7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e702c9885411a703a6d685b6020df88f') in 0.930324667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
